@@ -13,4 +13,4 @@
 
 # Podcast
 
-Je serais bien tenté, à moyen terme, de faire une introduction (une étude du texte assez accessible) au chapitre 1er du capital sous forme de podcast audio. Quéstenpenses ?
+1) Introduction au chapitre premier du Capital.
