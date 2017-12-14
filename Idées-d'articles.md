@@ -11,6 +11,6 @@
 2) Peuchet, du suicide
 3) Contribution à la critique de La philosophie du droit de Hegel
 
-# Podcast
+# Podcast
 
-1) Introduction au chapitre premier du Capital.
+1) Introduction au chapitre premier du Capital (par Guillaume Paulet!)
