@@ -7,9 +7,8 @@
 
 # Textes radicaux
 
-1) De la misère en milieu étudiant
-2) Peuchet, du suicide
-3) Contribution à la critique de La philosophie du droit de Hegel
+1) Peuchet, du suicide
+2) Contribution à la critique de La philosophie du droit de Hegel
 
 # Podcast
 
