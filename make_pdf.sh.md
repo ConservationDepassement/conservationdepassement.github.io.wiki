@@ -17,7 +17,7 @@ Les tags <img> des fichiers html sont relatifs au répertoire de index.html:
 /textes/dominique_karamazov/misere_du_feminisme/index.html
 /textes/dominique_karamazov/misere_du_feminisme/img1.jpg
 /textes/dominique_karamazov/misere_du_feminisme/img2.jpg
-etc.
+[etc.]
 ```
 tandis que les balises images MD sont relatifs au répertoire du fichier MD:  
 ```        
