@@ -32,3 +32,4 @@ __Solution: faire des liens symboliques entre './misere_du_feminisme/\*jpg' et '
 # Textes qui posent problème
 
 * textes/ojtr/le_militantisme_stade_supreme_de_l_alienation.md : problème de caractère Unicode
+* textes/dominique_karamazov/misere_du_feminisme.md : problème avec les images réglé avec liens symboliques comme décrit dans *Chemins d'accès aux images*
