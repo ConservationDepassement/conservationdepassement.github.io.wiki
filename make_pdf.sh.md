@@ -8,10 +8,6 @@ Quelques règles pour que cela fonctionne bien:
 
 * peut être générée si `toc: true` et `lang: fr` sont précisés dans le header YAML du MD
 
-# Textes qui posent problème
-
-* textes/ojtr/le_militantisme_stade_supreme_de_l_alienation.md : problème de caractère Unicode
-
 # Chemins d'accès aux images
 
 *(exemple avec _textes/dominique_karamazov/misere_du_feminisme.md_)*
@@ -32,3 +28,7 @@ textes/dominique_karamazov/img2.jpg
 ```
 Du coup, quand on génère un PDF, `pandoc` cherche les images dans *textes/dominique_karamazov/misere_du_feminisme/* ; puisque ce dossier est généré par `jekyll` pour le site mais qu'il n'existe pas en dehors de *_site*, `pandoc` ne trouve pas les images et échoue à créer un PDF complet.  
 __Solution: faire des liens symboliques entre './misere_du_feminisme/\*jpg' et './\*jpg'__
+
+# Textes qui posent problème
+
+* textes/ojtr/le_militantisme_stade_supreme_de_l_alienation.md : problème de caractère Unicode
