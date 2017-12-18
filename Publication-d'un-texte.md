@@ -1,6 +1,7 @@
 * À chaque publication, il est nécessaire de publier un post y faisant référence.
     * L'image miniature d'un post doit faire environ 200x258px
 * À chaque publication, il est nécessaire de rajouter le lien *manuellement* dans *textes/index.html*
+* Pour générer les PDF et EPUB du texte, utiliser `./make_pdf.sh textes/{NOM_PRÉNOM}/` (voir `./make_pdf.sh --help`)
 * Les images dont se sert un texte doivent se trouver dans *./{NOM_DU_TEXTE}/* par rapport à *{NOM_DU_TEXTE}.md*
     * en effet, `jekyll` créé l'*index.html* dans le dossier *{NOM_DU_TEXTE}/*
     * exemple pour *textes/nom_prénom/ce_texte/*
