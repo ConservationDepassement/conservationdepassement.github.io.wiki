@@ -12,7 +12,7 @@ Quelques règles pour que cela fonctionne bien:
 
 *(exemple avec _textes/dominique_karamazov/misere_du_feminisme.md_)*
 
-Les tags <img> des fichiers html sont relatifs au répertoire de index.html:  
+Les tags `<img>` des fichiers HTML sont relatifs au répertoire de *index.html*:  
  ```
 /textes/dominique_karamazov/misere_du_feminisme/index.html
 /textes/dominique_karamazov/misere_du_feminisme/img1.jpg
@@ -26,8 +26,8 @@ textes/dominique_karamazov/img1.jpg
 textes/dominique_karamazov/img2.jpg
 [etc.]
 ```
-Du coup, quand on génère un PDF, `pandoc` cherche les images dans *textes/dominique_karamazov/misere_du_feminisme/* ; puisque ce dossier est généré par `jekyll` pour le site mais qu'il n'existe pas en dehors de *_site*, `pandoc` ne trouve pas les images et échoue à créer un PDF complet.  
-__Solution: faire des liens symboliques entre './misere_du_feminisme/\*jpg' et './\*jpg'__
+Du coup, quand on génère un PDF, `pandoc` cherche les images dans *textes/dominique_karamazov/misere_du_feminisme/* ; puisque ce dossier est généré par `jekyll` pour le site mais qu'il n'existe pas en dehors de *_site/*, `pandoc` ne trouve pas les images et échoue à créer un PDF complet.  
+__Solution: faire des liens symboliques entre './misere\_du\_feminisme/\*jpg' et './\*jpg'__
 
 # Textes qui posent problème
 
