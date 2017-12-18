@@ -2,7 +2,7 @@ S'appuie sur `pdc_gen.sh` (https://github.com/ResponSySS/pdc_gen) pour générer
 
 Quelques règles pour que cela fonctionne bien:
 * éviter les blocks HTML
-* pas de caractères Unicode chelous (accents bizarres, etc.)
+* pas de caractères Unicode chelous (accents, caractères avec accents, 'ç', etc.)
 
 # Utilisation
 
@@ -35,5 +35,4 @@ __Solution: faire des liens symboliques entre './misere\_du\_feminisme/\*jpg' et
 
 # Textes qui posent problème
 
-* *textes/ojtr/le_militantisme_stade_supreme_de_l_alienation.md* : problème de caractère Unicode
 * *textes/dominique_karamazov/misere_du_feminisme.md* : problème avec les images réglé avec liens symboliques comme décrit dans *Chemins d'accès aux images*
