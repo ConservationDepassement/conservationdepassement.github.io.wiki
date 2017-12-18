@@ -6,7 +6,7 @@ Quelques règles pour que cela fonctionne bien:
 
 # Utilisation
 
-Utilisation : voir `./make_pdf.sh --help`.
+Voir `./make_pdf.sh --help`.
 
 # Table des matières
 
