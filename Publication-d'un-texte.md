@@ -8,6 +8,6 @@
         * `$ ls textes/nom_prénom/ce_texte/` => `img1.jpg   img2.jpg`
         * la page HTML générée sera */textes/nom_prénom/ce_texte/index.html* (http://aufhebung.fr/textes/nom_prénom/ce_texte/)
 * Générer les PDF et EPUB du texte avec `./make_pdf.sh textes/{NOM_PRÉNOM}/` (voir `./make_pdf.sh --help`)
-    * pour résoudre les éventuelles difficultés relatives aux chemins d'accès des images, voir: [make_pdf.sh](make_pdf.sh)
+    * pour résoudre les éventuelles difficultés relatives aux chemins d'accès des images, voir: [make_pdf.sh](make_pdf.sh#chemins-daccès-aux-images)
 * Mangez du fromage
 
