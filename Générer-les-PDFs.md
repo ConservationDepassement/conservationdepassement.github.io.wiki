@@ -1,4 +1,4 @@
-S'appuie sur `pdc_gen.sh` (https://github.com/ResponSySS/pdc_gen) pour générer récursivement les fichiers PDF/EPUB/etc. correpondants aux fichiers MD trouvés grâce à `pandoc`.
+S'appuie sur `pdc_gen.sh` (https://github.com/ResponSySS/pdc_gen) pour générer récursivement les fichiers PDF/EPUB/etc. correpondants aux fichiers MD trouvés grâce à `find` et `pandoc`.
 
 Quelques règles pour que cela fonctionne bien:
 * éviter les blocks HTML
@@ -6,7 +6,7 @@ Quelques règles pour que cela fonctionne bien:
 
 # Utilisation
 
-Voir `./make_pdf.sh --help`.
+Voir `make help`.
 
 # Table des matières
 
