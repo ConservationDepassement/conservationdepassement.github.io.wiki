@@ -30,8 +30,13 @@ textes/dominique_karamazov/img1.jpg
 textes/dominique_karamazov/img2.jpg
 [etc.]
 ```
-Du coup, quand on génère un PDF, `pandoc` cherche les images dans *textes/dominique_karamazov/misere_du_feminisme/* ; puisque ce dossier est généré par `jekyll` pour le site mais qu'il n'existe pas en dehors de *_site/*, `pandoc` ne trouve pas les images et échoue à créer un PDF complet.  
+Du coup, quand on génère un PDF, `pandoc` cherche les images dans *textes/dominique_karamazov/misere_du_feminisme/* ; puisque ce dossier est généré par `jekyll` pour le site mais qu'il n'existe pas en dehors de *_site/*, `pandoc` ne trouve pas les images et échoue à créer un PDF complet.
+
 __Solution: faire des liens symboliques entre './misere\_du\_feminisme/\*jpg' et './\*jpg'__
+```
+cd textes/dominique_karamazov/
+ln -s misere_du_feminisme/* .
+```
 
 # Textes qui posent problème
 
