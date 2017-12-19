@@ -7,8 +7,8 @@ Exemple de thématique: "L'immigration" avec: texte de Debord "Note sur la « qu
 
 Textes :
 
-* Jean Baudrillard, "Nique ta mère !"
 * Peuchet, du suicide
+* Jean Baudrillard, "Nique ta mère !" [À DÉBATTRE]
 * Contribution à la critique de La philosophie du droit de Hegel
 
 Vidéo :
