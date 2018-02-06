@@ -1,6 +1,6 @@
 * À chaque publication, il est nécessaire de publier un post y faisant référence.
-    * L'image miniature d'un post doit faire environ 200x258px
-* À chaque publication, il est nécessaire de rajouter le lien *manuellement* dans *textes/index.html*
+    * L'image miniature (`thumbnail`) d'un post doit faire environ 200x258px
+* À chaque publication, il est nécessaire de rajouter le lien *manuellement* dans *textes/index.html* (index de la bibliothèque)
 * Les images dont se sert un texte doivent se trouver dans *./{NOM_DU_TEXTE}/* par rapport à *{NOM_DU_TEXTE}.md*
     * en effet, `jekyll` créé l'*index.html* dans le dossier *{NOM_DU_TEXTE}/*
     * exemple pour *textes/nom_prénom/ce_texte/*
@@ -9,5 +9,6 @@
         * la page HTML générée sera */textes/nom_prénom/ce_texte/index.html* (http://aufhebung.fr/textes/nom_prénom/ce_texte/)
 * Générer les PDF et EPUB du texte en faisant `make ROOT=textes/{NOM_PRÉNOM}/` dans le dossier racine du site (là où il y a la *Makefile*) (voir `make help`)
     * pour résoudre les éventuelles difficultés relatives aux chemins d'accès des images, voir [section "Chemins d'accès..." dans Générer-les-PDFs](./Générer-les-PDFs#chemins-daccès-aux-images)
+* Personnaliser l'image associée à la page lorsqu'elle sera partagé (image OpenGraph `og:image`) sur les réseaux sociaux en utilisant la variable `image` ou `thumbnail` (si le texte n'a pas d'image)
 * Mangez du **fromage**
 
