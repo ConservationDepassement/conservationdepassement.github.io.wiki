@@ -23,7 +23,7 @@ Les tags `<img>` des fichiers HTML sont relatifs au répertoire de *index.html*:
 /textes/dominique_karamazov/misere_du_feminisme/img2.jpg
 [etc.]
 ```
-Ici, `./img1.jpg` renverra à `/textes/dominique_karamazov/misere_du_feminisme/img1.jpg`.
+Ici, `./img1.jpg` renverra à `/textes/dominique_karamazov/misere_du_feminisme/img1.jpg`, etc.
 
 En revanche, les balises images MD sont relatifs au répertoire du fichier MD:  
 ```        
@@ -32,7 +32,7 @@ textes/dominique_karamazov/img1.jpg
 textes/dominique_karamazov/img2.jpg
 [etc.]
 ```
-Ici, `./img1.jpg` renverra à `textes/dominique_karamazov/img1.jpg`.
+Ici, `./img1.jpg` renverra à `textes/dominique_karamazov/img1.jpg`, etc.
 
 Du coup, quand on génère un PDF, `pandoc` cherche les images dans *textes/dominique_karamazov/misere_du_feminisme/* ; puisque ce dossier est généré par `jekyll` pour le site mais qu'il n'existe pas en dehors de *_site/*, `pandoc` ne trouve pas les images et échoue à créer un PDF complet.
 
@@ -44,7 +44,7 @@ ln -s misere_du_feminisme/* .
 
 ## De l'utilisation des chemins absolus
 
-Comme l'on se sert des fichiers MD pour générer à la fois une page du site avec Jekyll et un PDF/EPUB avec `pandoc`, il faut que les chemins d'accès soient valides pour les deux programmes, ce qui implique donc de ne pas utiliser des chemins relatifs comme `/textes/dominique_karamazov/misere_du_feminisme/img1.jpg`, puisque cela reviendrait à dire que `pandoc` doit trouver l'image dans un dossier du système *local* qui s'appelerait `textes/dominique_karamazov/`.
+Comme l'on se sert des fichiers MD pour générer à la fois la page du site correspondante avec Jekyll et un PDF/EPUB avec `pandoc`, il faut que les chemins d'accès soient valides pour les deux environnement (serveur distant où sera publié le site et système local où seront générés les PDFs/EPUBs), ce qui implique donc de ne pas utiliser des chemins relatifs comme `/textes/dominique_karamazov/misere_du_feminisme/img1.jpg`, puisque cela reviendrait à dire que `pandoc` doit trouver l'image dans un dossier du système *local* qui s'appelerait `textes/dominique_karamazov/`.
 
 # Textes qui posent problème
 
