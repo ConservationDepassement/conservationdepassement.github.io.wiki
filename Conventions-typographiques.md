@@ -4,7 +4,8 @@
 
 ### Usage
 
-* Espace pour les guillemets « français », pas d'espace pour les "autres".
+* Espace pour les guillemets « français ».
+* Pas d'espace pour les guillemets "anglais".
 
 #### Citation et point final
 
@@ -29,14 +30,16 @@ Toujours après les guillemets et, si possible, avant le point.
 
 ### Usage
 
-* `{espace};{espace}`, comme dans : "ta mère ; cette chienne".
-* `{espace}:{espace}`, comme dans : "ton père : ce chien".
+Toujours des espaces autour.
+
+* `Ta mère ; cette chienne.`
+* `Ton père : ce chien.`
 
 ## Parenthèses et crochets
 
-Jamais d'espace intérieurs.
+Jamais d'espaces intérieurs.
 
-* `ceci est mon sang (en fait du bon vin)`
+* `Ceci est mon sang (en fait du bon vin).`
 
 # Notices bibliographiques et NDLR
 
