@@ -31,9 +31,10 @@ Toujours après les guillemets et, si possible, avant le point.
 ### Usage
 
 Toujours des espaces autour.
-
-* `Ta mère ; cette chienne.`
-* `Ton père : ce chien.`
+```
+Ta mère ; cette chienne.  
+Ton père : ce chien.
+```
 
 ## Parenthèses et crochets
 
