@@ -66,3 +66,7 @@ Exemple :
 	  
 	[^note]: *[NDLR]* Ceci est la note de bas de page.
 ```
+
+# Capitalisation
+
+La capitalisation des titres suit la règle standard du *title case* : `Les Articles, les Prépositions et les Conjonctions Courtes ne Sont pas Capitalisés (et la Première Lettre l'Est Toujours)`.
