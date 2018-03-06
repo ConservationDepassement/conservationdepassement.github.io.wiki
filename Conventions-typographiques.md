@@ -22,14 +22,21 @@ Toujours après les guillemets et, si possible, avant le point.
 
 ### Fonction
 
-* Les guillemets français (`«»`) servent à reproduire un verbatim (citation) tandis que les guillemets "anglais" (`""`) servent à caractériser une expression (façon de dire, ironie, etc.).
+* Guillemets français (`«»`) : servent à reproduire un verbatim (citation).
+* Guillemets  "anglais" (`""`) : servent à caractériser une expression (façon de dire, ironie, etc.).
 
 ## Le point-virgule et le deux-points
 
 ### Usage
 
-* `[espace];[espace]`, comme dans : "ta mère ; cette chienne".
-* `[espace]:[espace]`, comme dans : "ton père : ce chien".
+* `{espace};{espace}`, comme dans : "ta mère ; cette chienne".
+* `{espace}:{espace}`, comme dans : "ton père : ce chien".
+
+## Parenthèses et crochets
+
+Jamais d'espace intérieurs.
+
+* `ceci est mon sang (en fait du bon vin)`
 
 # Notices bibliographiques et NDLR
 
@@ -42,7 +49,8 @@ Si la note bibliographique se trouve à la fin du texte en guise d'indication de
 
 ## NDLR
 
-Les mettre de préférence en notes de bas de page. Format : `*[NDLR]*`.  
+Les mettre de préférence en notes de bas de page.  
+Format : `*[NDLR]* ...`.  
 Exemple :  
 ```
 	Blah blah blah[^note].
