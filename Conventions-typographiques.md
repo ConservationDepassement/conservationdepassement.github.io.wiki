@@ -2,12 +2,16 @@
 
 ## Guillemets français (`«»`) et anglais (`""`)
 
-### Usage
+### Usages
 
 * Espace pour les guillemets `« français »`.
 * Pas d'espace pour les guillemets `"anglais"`.
 
-#### Citation et point final
+```
+Un membre éminent du PS, qui se faisait appeler "le violeur d'enfants", s'exclama : « j'ai vu Cohn-Bendit hier ! ».
+```
+
+#### Citations et point final
 
 Deux cas : soit la phrase entière est une citation (1), soit seulement une partie de la phrase l'est (2).  
 
@@ -21,20 +25,18 @@ Toujours après les guillemets et, si possible, avant le point.
 1. `« Ceci est la phrase citée. »[^note]`
 2. `La citation est : « celle-ci »[^note].`
 
-### Fonction
+### Fonctions
 
 * Guillemets français (`«»`) : servent à reproduire un verbatim (citation).
 * Guillemets  "anglais" (`""`) : servent à caractériser une expression (façon de dire, ironie, etc.).
 
-## Le point-virgule et le deux-points
-
-### Usage
+## Point-virgules, deux-points, points d'exclamation et d'interrogation
 
 Toujours des espaces autour.
 
 ```
-Ta mère ; cette chienne.  
-Ton père : ce chien.
+Ta mère ; cette chienne !  
+Ton père : ce chien ?
 ```
 
 ## Parenthèses et crochets
