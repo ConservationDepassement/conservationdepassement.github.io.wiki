@@ -38,9 +38,7 @@ Toujours après les guillemets et, si possible, avant le point.
 * `{Prénom Nom}, *{Titre de l'œuvre}*, {édition}, {date}[, {pages citées}]`, comme dans : "Guy Debord, *Œuvres complètes*, Gallimard, 2006, p. 1588-1591".
 * `{Prénom Nom}, « {Titre de l'article} », *{Source}*, {édition}, {date}[, {pages citées}]`, comme dans : "Federica Montseny, « 19 de Julio Catalán », *Fragua Social*, 19 juillet 1937".
 
-
-
-* Si la note bibliographique se trouve à la fin du texte en guise d'indication de la source, tout est en italique, comme sur la page\ :\ <http://aufhebung.fr/textes/guy_debord/notes_sur_la_question_des_immigr%C3%A9s/>
+Si la note bibliographique se trouve à la fin du texte en guise d'indication de la source, tout est en italique (pour dénoter qu'elle ne fait pas partie du texte), comme sur la page : <http://aufhebung.fr/textes/guy_debord/notes_sur_la_question_des_immigr%C3%A9s/>
 
 ## NDLR
 
