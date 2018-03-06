@@ -1,47 +1,53 @@
-# Guillemets français (`«»`) et anglais (`""`)
+# Ponctuation
 
-## Usage
+## Guillemets français (`«»`) et anglais (`""`)
+
+### Usage
 
 * Espace pour les guillemets « français », pas d'espace pour les "autres".
 
-### Citation et point final
+#### Citation et point final
 
 Deux cas : soit la phrase entière est une citation (1), soit seulement une partie de la phrase l'est (2).  
 
 1. `« Ceci est la phrase citée. »` : ici le point est englobé dans la citation.
 2. `La citation est : « celle-ci ».` : ici le point est à l'extérieur de la citation.
 
-### Notes de bas de page
+#### Notes de bas de page
 
 Toujours après les guillemets et, si possible, avant le point.
 
 1. `« Ceci est la phrase citée. »[^note]`
 2. `La citation est : « celle-ci »[^note].`
 
-## Fonction
+### Fonction
 
 * Les guillemets français (`«»`) servent à reproduire un verbatim (citation) tandis que les guillemets "anglais" (`""`) servent à caractériser une expression (façon de dire, ironie, etc.).
 
-# Le point-virgule et le deux-points
+## Le point-virgule et le deux-points
 
-## Usage
+### Usage
 
 * `[espace];[espace]`, comme dans : "ta mère ; cette chienne".
 * `[espace]:[espace]`, comme dans : "ton père : ce chien".
 
-# Notices bibliographique
+# Notices bibliographiques et NDLR
+
+## Notices bibliographiques
 
 * `{Prénom Nom}, *{Titre de l'œuvre}*, {édition}, {date}[, {pages citées}]`, comme dans : "Guy Debord, *Œuvres complètes*, Gallimard, 2006, p. 1588-1591".
 * `{Prénom Nom}, « {Titre de l'article} », *{Source}*, {édition}, {date}[, {pages citées}]`, comme dans : "Federica Montseny, « 19 de Julio Catalán », *Fragua Social*, 19 juillet 1937".
 
---
+
 
 * Si la note bibliographique se trouve à la fin du texte en guise d'indication de la source, tout est en italique, comme sur la page\ :\ <http://aufhebung.fr/textes/guy_debord/notes_sur_la_question_des_immigr%C3%A9s/>
 
-# NDLR
+## NDLR
 
 Les mettre de préférence en notes de bas de page. Format : `*[NDLR]*`.  
 Exemple :  
+```
 	Blah blah blah[^note].
 	  
 	[^note]: *[NDLR]* Ceci est la note de bas de page.
+```
