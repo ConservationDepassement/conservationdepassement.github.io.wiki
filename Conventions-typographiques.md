@@ -31,6 +31,7 @@ Toujours après les guillemets et, si possible, avant le point.
 ### Usage
 
 Toujours des espaces autour.
+
 ```
 Ta mère ; cette chienne.  
 Ton père : ce chien.
@@ -40,7 +41,9 @@ Ton père : ce chien.
 
 Jamais d'espaces intérieurs.
 
-* `Ceci est mon sang (en fait du bon vin).`
+```
+Ceci est mon sang (en fait du bon vin).
+```
 
 # Notices bibliographiques et NDLR
 
