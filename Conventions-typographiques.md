@@ -4,8 +4,8 @@
 
 ### Usage
 
-* Espace pour les guillemets « français ».
-* Pas d'espace pour les guillemets "anglais".
+* Espace pour les guillemets `« français »`.
+* Pas d'espace pour les guillemets `"anglais"`.
 
 #### Citation et point final
 
