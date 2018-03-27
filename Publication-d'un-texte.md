@@ -3,7 +3,7 @@
 * À chaque publication, il est nécessaire de rajouter le lien *manuellement* dans *textes/index.html* (index de la bibliothèque)
 * Le texte doit suivre les conventions typographiques : voir [section "Conventions typographiques"](./Conventions-typographiques).
     * Dans le cas d'un extrait, le post est formatté comme suit :   
-`title:    "{Nom de la Série} (partie X)"`    
+`title:    "{Nom de la Série ou du Chapitre} (partie X)"`    
 `subtitle: "Extraits du chapitre X de <i>{Titre de l'Œuvre}</i>."`.  
 Toujours mettre la référence bibliographique en bas du post :  
 `{Prénom Nom}, *{Titre de l'Œuvre}* [(date d'origine)], {édition}, {date}.`  
