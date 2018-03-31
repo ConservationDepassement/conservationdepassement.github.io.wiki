@@ -17,6 +17,7 @@ Exemple : <http://aufhebung.fr/2018-02-l-entraide-parmi-les-sauvages/>
         * la page HTML générée sera */textes/nom_prénom/ce_texte/index.html* (http://aufhebung.fr/textes/nom_prénom/ce_texte/)
 * Générer les PDF et EPUB du texte en faisant `make ROOT=textes/{NOM_PRÉNOM}/` dans le dossier racine du site (là où il y a la *Makefile*) (voir `make help`)
     * pour résoudre les éventuelles difficultés relatives aux chemins d'accès des images, voir [section "Chemins d'accès..." dans Générer-les-PDFs](./Générer-les-PDFs#chemins-daccès-aux-images)
-* Personnaliser l'image associée à la page lorsqu'elle sera partagé (image OpenGraph `og:image`) sur les réseaux sociaux en utilisant la variable `image` ou (si le texte n'a pas d'image)  `thumbnail` (qui est donc la même variable que pour l'image miniature en page d'accueil)
+* Personnaliser l'image associée à la page lorsqu'elle sera partagé (image OpenGraph `og:image`) sur les réseaux sociaux en utilisant la variable `image` ou (si le texte n'a pas d'image) `thumbnail` (qui est donc la même variable que pour l'image miniature en page d'accueil)
+    * La valeur de `thumbnail` et d'image doit être un chemin relatif depuis la racine du site (comme */img/texte_cool/lol.jpg*)
 * Mangez du **fromage**
 
