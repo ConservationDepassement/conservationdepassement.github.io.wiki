@@ -50,7 +50,7 @@ ln -s misere-du-feminisme/* .
 ## De l'utilisation des chemins absolus
 
 Comme on se sert des fichiers MD pour générer à la fois une page web (*jekyll*) et un PDF/EPUB (*pandoc*), **les chemins d'accès doivent être valides pour les deux environnement** (**serveur distant** où sera publié le site **et système local** où seront générés les PDFs/EPUBs).  
-Cela implique donc de ne pas utiliser des chemins comme `/textes/la-guerre-sociale/misere-du-feminisme/img1.jpg`, puisque cela reviendrait à dire que *pandoc* doit trouver l'image dans un dossier du système **local** qui s'appelerait `/textes/la-guerre-sociale/`.
+Cela implique donc de ne pas utiliser des chemins comme `/textes/la-guerre-sociale/misere-du-feminisme/img1.jpg`. Car, s'il est valide pour le serveur web et *jekyll*, il n'est pas valide pour *pandoc*  puisque cela revient à dire que l'image se trouve dans un dossier du système **local** qui s'appelerait `/textes/la-guerre-sociale/`.
 
 # Textes qui posent problème
 
