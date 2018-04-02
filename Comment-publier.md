@@ -87,11 +87,22 @@ Pour ce faire, *jekyll* utilise notamment les templates du dossier **_layouts/**
 Toutes les pages, à l'exception de celles du dossier *_posts/*, sont générés en **index.html** dans un sous-dossier éponyme.    
 Les pages du dossier **_posts/** sont générés dans des sous-dossiers à la racine du site.  
 
+La page d'accueil indexe automatiquement tous les fichiers du dossier *_posts/*.
+
 ### Exemples 
 * `about.md` → `_site/about/index.html` (accessible via <https://aufhebung.fr/about/>).  
 * `_posts/2017-07-11-le-fetichisme-de-la-marchandise.md` → `_site/2017-07-11-le-fetichisme-de-la-marchandise/index.html` (accessible via <https://aufhebung.fr/2017-07-le-fetichisme-de-la-marchandise/>).
 
-La page d'accueil indexe automatiquement tous les fichiers du dossier *_posts/*.
+## Faire sa propre page
+
+### Publier un article
+
+Pour publier un article, il suffit donc de mettre votre fichier Markdown, formatté comme suit, dans le dossier *_posts/* : `_post/{année}-{mois}-{jour}-{titre-de-l-article}.md`.  
+Exemple : `_posts/2017-09-17-livre-audio-la-guerre-civile-en-france-chapitre-1.md`.
+
+### Publier un texte
+
+Pour publier un texte, il suffit donc de mettre votre fichier Markdown dans le dossier **. 
 
 ### Chemins d'accès aux images
 
