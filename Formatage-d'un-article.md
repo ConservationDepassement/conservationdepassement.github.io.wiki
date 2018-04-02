@@ -20,7 +20,8 @@ Chaque page comporte un header qui instruit *jekyll* afin de générer la page s
 
 Voir par exemple [**_posts/2017-10-09-l-heure-la-plus-sombre-87.md**](https://raw.githubusercontent.com/ResponSySS/responsyss.github.io/master/_posts/2017-10-09-l-heure-la-plus-sombre-87.md).
 
-* Doit être nommé selon le format suivant : `_posts/{année}-{mois}-{jour}-{titre-de-l-article}.md`  
+* Doit être nommé selon le format suivant :  
+`_posts/{année}-{mois}-{jour}-{titre-de-l-article}.md`  
 Exemple :`_posts/2017-09-17-livre-audio-la-guerre-civile-en-france-chapitre-1.md`.
 
 ### Extraits d'une œuvre
