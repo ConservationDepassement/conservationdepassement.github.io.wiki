@@ -6,7 +6,7 @@ Quelques règles pour que cela fonctionne bien:
 
 # Utilisation
 
-Voir `make help`.
+Voir `$ make help`.
 
 # Table des matières
 

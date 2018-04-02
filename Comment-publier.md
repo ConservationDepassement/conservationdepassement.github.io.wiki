@@ -8,7 +8,7 @@ C'est donc tout naturellement que nous vous exhortons de n'utiliser que des syst
 
 ### Outils nécessaires
 
-Le travail direct sur le site s'effectue par l'intermédiaire de **git**. Il n'est pas nécessaire de connaître *git* en profondeur, il faut simplement en connaître les bases.
+Le travail direct sur le site s'effectue par l'intermédiaire de **git** et de la plateforme **GitHub**. Il n'est pas nécessaire de connaître *git* en profondeur, il faut simplement en connaître les bases.
 
 1) Guide de démarrage très accessible : <https://rogerdudler.github.io/git-guide/><sup>1</sup>
 2) Allez plus loin : <https://git-scm.com/book/en/v2>
@@ -31,6 +31,8 @@ Notre site utilise **jekyll**<sup>2</sup>, un programme permettant de générer 
 Le site est construit par *jekyll* dans le dossier **_site/**, qui contient donc effectivement tout ce que l'on voit lorsqu'on se rend à l'adresse <https://aufhebung.fr>.  
 Pour ce faire, *jekyll* utilise notamment les templates du dossier **_layouts/** et les bouts de page du dossier **_includes/**.
 
+Lorsque les fichiers sont uploadés (`git push`) dans le répertoire *GitHub*, GitHub se charge de lancer *jekyll* pour générer le site ; il n'y a donc pas besoin d'installer *jekyll* pour créé sa propre page (et tant mieux).
+
 ---
 
 *2.* <https://jekyllrb.com/>
@@ -48,16 +50,13 @@ La page d'accueil indexe automatiquement tous les fichiers du dossier *_posts/*.
 
 ## Faire sa propre page
 
+**NOTE** : un des administrateurs principaux est un gros maniaque, mais ne vous inquiétez pas, c'est pour le bien de tous !
+
 ### Publier un article
 
-Pour publier un article, il suffit donc de mettre votre fichier Markdown dans le dossier *_posts/*, nommé selon le format suivant : `_posts/{année}-{mois}-{jour}-{titre-de-l-article}.md`.  
-Exemple : `_posts/2017-09-17-livre-audio-la-guerre-civile-en-france-chapitre-1.md`.
+Pour publier un article, il suffit donc de mettre votre fichier Markdown dans le dossier *_posts/*.
 
-Il y a 4 types d'article, caractérisé par la variable `content_type` :
-* `book` : texte de la bibliothèque ;
-* `event` : annonce d'une conférence, d'une rencontre, etc...
-* `video` : publication d'une vidéo ;
-* `article` : article classique.
+Voir : [Formatage d'un article](./Formatage-d'un-article.md).
 
 ### Publier un texte
 
