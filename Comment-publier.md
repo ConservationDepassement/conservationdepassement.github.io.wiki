@@ -32,14 +32,6 @@ _1._ C'est avec ça que votre serviteur (qui écrit ses lignes) a appris *git* s
 ```
 aufhebung.fr/
 ├── about.md
-├── build_aux
-│   └── ...
-├── _config.yml
-├── contribuer.md
-├── css
-│   └── ...
-├── drive
-│   └── ...
 ├── img
 │   ├── ...
 │   ├── aufhebung_logo.png
@@ -68,15 +60,12 @@ aufhebung.fr/
 │   └── ...
 ├── _posts
 │   ├── 2017-07-10-de-l-alienation-des-communautes-primitives.md
-│   ├── ...
-│   └── 2018-03-29-a-propos-du-collectif-aufhebung.md
+│   └── ...
 ├── README.md
 ├── _site
 │   ├── 2017-07-de-l-alienation-des-communautes-primitives
 │   ├── ...
 │   ├── about
-│   │   └── index.html
-│   ├── contribuer
 │   │   └── index.html
 │   └── ...
 └── textes
