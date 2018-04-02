@@ -49,4 +49,4 @@ Voir par exemple [**_posts/2017-12-03-misere-du-feminisme.md**](https://raw.gith
 
 ## Avant de publier
 
-Faire un tour vers le [pense-bête](./Pense-bête-:-nouvelle-publication.md) !
+Faire un tour vers le [pense-bête](./Pense-bête-:-nouvelle-publication) !
