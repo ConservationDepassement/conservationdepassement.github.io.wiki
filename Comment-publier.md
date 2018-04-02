@@ -83,9 +83,9 @@ Le site est construit par *jekyll* dans le dossier *_site/*, qui contient donc e
 Pour ce faire, *jekyll* utilise les templates du dossier *_layouts/* et les bouts de page du dossier *_includes/*.
 
 Toutes les pages, à l'exception de celles du dossier *_posts/*, sont générés en *index.html* dans un sous-dossier éponyme.    
-Exemple : `about.md` devient `_site/about/index.html` sur le site.  
+Exemple : `about.md` → `_site/about/index.html` (accessible via <https://aufhebung.fr/about/>).  
 Les pages du dossier *_posts/* sont générés dans des sous-dossiers à la racine du site.  
-Exemple : `_posts/2017-07-10-de-l-alienation.md` devient `_site/2017-07-de-l-alienation/index.html` sur le site.
+Exemple : `_posts/2018-03-24-contribuer` → `_site/2018-03-24-contribuer/index.html` (accessible via <https://aufhebung.fr/2018-03-24-contribuer/>).
 
 La page d'accueil est issue d'une template spéciale, *index.html*.
 
