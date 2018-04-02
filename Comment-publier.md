@@ -8,10 +8,10 @@ C'est donc tout naturellement que nous vous exortons de n'utiliser que des syst�
 
 Le travail direct sur le site s'effectue par l'intermédiaire de **git**. Il n'est pas nécessaire de connaître *git* en profondeur, il faut simplement en connaître les bases.
 
-1) Guide de démarrage très accessible : <https://rogerdudler.github.io/git-guide/>[^git_made_simple]
+1) Guide de démarrage très accessible : <https://rogerdudler.github.io/git-guide/><sup>1</sup>
 2) Allez plus loin : <https://git-scm.com/book/en/v2>
 
-[^git_made_simple]: C'est avec ça que votre serviteur (qui écrit ses lignes) a appris *git* sur le tas.
+_1._ C'est avec ça que votre serviteur (qui écrit ses lignes) a appris *git* sur le tas.
 
 ### Terminologie
 
