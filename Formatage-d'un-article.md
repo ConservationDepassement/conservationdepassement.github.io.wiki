@@ -2,6 +2,10 @@ La meilleure technique pour ne rien oublier est de partir de la copie d'un fichi
 
 ## Article classique
 
+```
+
+```
+
 ### Nom du fichier
 
 Doit être nommé selon le format suivant :  
@@ -22,6 +26,8 @@ Il y a 4 types d'article, caractérisé par la variable `content_type` :
 * `article` : article classique.
 
 ## Article renvoyant à un texte
+
+(exemple avec (**_posts/2017-12-03-misere-du-feminisme.md**)[https://raw.githubusercontent.com/ResponSySS/responsyss.github.io/master/_posts/2017-12-03-misere-du-feminisme.md])
 
 ```
 
