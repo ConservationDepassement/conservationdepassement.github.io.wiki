@@ -25,6 +25,7 @@ Exemple :`_posts/2017-09-17-livre-audio-la-guerre-civile-en-france-chapitre-1.md
 
 ### Extraits d'une œuvre
 
+Voir par exemple [**_posts/2018-01-11-la-guerre-d-espagne-partie-1.md**](https://raw.githubusercontent.com/ResponSySS/responsyss.github.io/master/_posts/2018-01-11-la-guerre-d-espagne-partie-1.md).
 
 ## Post renvoyant à un texte
 
