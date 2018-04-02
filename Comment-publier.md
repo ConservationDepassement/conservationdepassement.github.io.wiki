@@ -78,13 +78,13 @@ aufhebung.fr/
 
 --->
 
-Notre site utilise *jekyll*<sup>1A</sup>, un programme permettant de générer des pages web HTML (*.html*) à partir de simples fichiers texte formattés en Markdown (*.md*).  
-Le site est construit par *jekyll* dans le dossier *_site/*, qui contient donc effectivement tout ce que l'on voit lorsqu'on se rend à l'adresse <https://aufhebung.fr>.  
-Pour ce faire, *jekyll* utilise les templates du dossier *_layouts/* et les bouts de page du dossier *_includes/*.
+Notre site utilise **jekyll**<sup>1A</sup>, un programme permettant de générer des pages web HTML (*.html*) à partir de simples fichiers texte formattés en Markdown (*.md*).  
+Le site est construit par *jekyll* dans le dossier **_site/**, qui contient donc effectivement tout ce que l'on voit lorsqu'on se rend à l'adresse <https://aufhebung.fr>.  
+Pour ce faire, *jekyll* utilise les templates du dossier **_layouts/** et les bouts de page du dossier **_includes/**.
 
-Toutes les pages, à l'exception de celles du dossier *_posts/*, sont générés en *index.html* dans un sous-dossier éponyme.    
+Toutes les pages, à l'exception de celles du dossier *_posts/*, sont générés en **index.html** dans un sous-dossier éponyme.    
 Exemple : `about.md` → `_site/about/index.html` (accessible via <https://aufhebung.fr/about/>).  
-Les pages du dossier *_posts/* sont générés dans des sous-dossiers à la racine du site.  
+Les pages du dossier **_posts/** sont générés dans des sous-dossiers à la racine du site.  
 Exemple : `_posts/2017-07-11-le-fetichisme-de-la-marchandise.md` → `_site/2017-07-11-le-fetichisme-de-la-marchandise/index.html` (accessible via <https://aufhebung.fr/2017-07-le-fetichisme-de-la-marchandise/>).
 
 La page d'accueil est issue d'une template spéciale, *index.html*.
