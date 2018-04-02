@@ -31,6 +31,10 @@ Notre site utilise **jekyll**<sup>1A</sup>, un programme permettant de générer
 Le site est construit par *jekyll* dans le dossier **_site/**, qui contient donc effectivement tout ce que l'on voit lorsqu'on se rend à l'adresse <https://aufhebung.fr>.  
 Pour ce faire, *jekyll* utilise notamment les templates du dossier **_layouts/** et les bouts de page du dossier **_includes/**.
 
+---
+
+*1A.* <https://jekyllrb.com/>
+
 ## Génération des pages web
 
 Toutes les pages, à l'exception de celles du dossier *_posts/*, sont générés en **index.html** dans un sous-dossier éponyme.    
@@ -60,6 +64,3 @@ Exemple : `textes/guy-debord/notes-sur-la-question-des-immigrés.md`.
 
 Voir [*Générer les PDFs*](./Générer-les-PDFs#Problème-des-chemins-daccès-aux-images).
 
----
-
-*1A.* <https://jekyllrb.com/>
