@@ -59,7 +59,7 @@ Si la note bibliographique se trouve à la fin du texte en guise d'indication de
 ## NDLR
 
 Les mettre de préférence en notes de bas de page.  
-Format : `*[NDLR]* ...`.  
+Format : `*[NDLR]* ...` (*[NDLR]* ...).  
 Exemple :  
 ```
 	Blah blah blah[^note].
