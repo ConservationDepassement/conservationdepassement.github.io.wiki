@@ -78,7 +78,7 @@ aufhebung.fr/
 
 --->
 
-Notre site utilise **jekyll**<sup>1A</sup>, un programme permettant de générer des pages web HTML (*.html*) à partir de simples fichiers texte formattés en Markdown (*.md*).  
+Notre site utilise **jekyll**<sup>1A</sup>, un programme permettant de générer des pages web HTML (*.html*) à partir de simples fichiers texte formatés en Markdown (*.md*).  
 Le site est construit par *jekyll* dans le dossier **_site/**, qui contient donc effectivement tout ce que l'on voit lorsqu'on se rend à l'adresse <https://aufhebung.fr>.  
 Pour ce faire, *jekyll* utilise notamment les templates du dossier **_layouts/** et les bouts de page du dossier **_includes/**.
 
@@ -97,7 +97,7 @@ La page d'accueil indexe automatiquement tous les fichiers du dossier *_posts/*.
 
 ### Publier un article
 
-Pour publier un article, il suffit donc de mettre votre fichier Markdown, formatté comme suit, dans le dossier *_posts/* : `_post/{année}-{mois}-{jour}-{titre-de-l-article}.md`.  
+Pour publier un article, il suffit donc de mettre votre fichier Markdown dans le dossier *_posts/*, nommé selon le format suivant : `_post/{année}-{mois}-{jour}-{titre-de-l-article}.md`.  
 Exemple : `_posts/2017-09-17-livre-audio-la-guerre-civile-en-france-chapitre-1.md`.
 
 ### Publier un texte
