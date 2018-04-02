@@ -9,8 +9,7 @@ Toujours mettre la référence bibliographique en bas du post :
 `{Prénom Nom}, *{Titre de l'Œuvre}* [(date d'origine)], {édition}, {date}.    
 Extraits du chap. X, "{Nom du Chapitre}", {pages citées}.`  
 Exemple : <http://aufhebung.fr/2018-02-l-entraide-parmi-les-sauvages/>
-* Les images dont se sert un texte doivent se trouver dans *./{titre-du-texte}/* par rapport à *{titre-du-texte}.md*
-    * en effet, *jekyll* créé l'*index.html* dans le dossier `{titre-du-texte}/`
+* Les images dont se sert un texte doivent se trouver dans `./{titre-du-texte}/` par rapport à `{titre-du-texte}.md` car *jekyll* créé la page `{titre-du-texte}/index.html`
     * exemple pour `textes/prénom-nom/ce-texte-là/`
         * `$ ls textes/prénom-nom/` → `ce-texte-là.md        ce-texte-là/`
         * `$ ls textes/prénom-nom/ce-texte-là/` → `img1.jpg        img2.jpg`
