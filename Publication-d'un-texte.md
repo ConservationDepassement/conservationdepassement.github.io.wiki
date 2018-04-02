@@ -13,7 +13,7 @@ Exemple : <http://aufhebung.fr/2018-02-l-entraide-parmi-les-sauvages/>
     * exemple pour `textes/prénom-nom/ce-texte-là/`
         * `$ ls textes/prénom-nom/` → `ce-texte-là.md        ce-texte-là/`
         * `$ ls textes/prénom-nom/ce-texte-là/` → `img1.jpg        img2.jpg`
-        * la page HTML générée sera */textes/prénom-nom/ce-texte-là/index.html* (http://aufhebung.fr/textes/prénom-nom/ce-texte-là/)
+        * l'URL serait <http://aufhebung.fr/textes/prénom-nom/ce-texte-là/>
 * Personnaliser l'image associée à la page lorsqu'elle sera partagé (image OpenGraph `og:image`) sur les réseaux sociaux en utilisant la variable `image` ou (si le texte n'a pas d'image) `thumbnail` (qui est donc la même variable que pour l'image miniature en page d'accueil)
     * La valeur de `thumbnail` et d'`image` doit être un chemin relatif depuis la racine du site (comme `/img/texte-cool/lol.jpg`)
 * Génération des PDFs/EPUBs : voir [*Générer les PDFs*](./Générer-les-PDFs.md)
