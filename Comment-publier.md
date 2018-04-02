@@ -56,7 +56,7 @@ La page d'accueil indexe automatiquement tous les fichiers du dossier *_posts/*.
 
 Pour publier un article, il suffit donc de mettre votre fichier Markdown dans le dossier *_posts/*.
 
-Voir : [Formatage d'un article](./Formatage-d'un-article.md).
+Voir : [Formatage d'un article](./Formatage-d'un-article).
 
 ### Publier un texte
 
