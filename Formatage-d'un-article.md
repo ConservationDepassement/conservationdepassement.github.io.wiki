@@ -28,10 +28,16 @@ Voir par exemple [**_posts/2017-10-09-l-heure-la-plus-sombre-87.md**](https://ra
 `_posts/{année}-{mois}-{jour}-{titre-de-l-article}.md`  
 Exemple :`_posts/2017-09-17-livre-audio-la-guerre-civile-en-france-chapitre-1.md`.
 
-
 ### Extraits d'une œuvre
 
 Voir par exemple [**_posts/2018-01-11-la-guerre-d-espagne-partie-1.md**](https://raw.githubusercontent.com/ResponSySS/responsyss.github.io/master/_posts/2018-01-11-la-guerre-d-espagne-partie-1.md).
+
+* Dans le cas d'un extrait, le post est formaté comme suit :   
+`title:    "{Nom de la Série ou du Chapitre} (partie X)"`    
+`subtitle: "Extraits du chapitre X de <i>{Titre de l'Œuvre}</i>."`.  
+Toujours mettre la référence bibliographique en bas du post :  
+`{Prénom Nom}, *{Titre de l'Œuvre}* [(date d'origine)], {édition}, {date}.    
+Extraits du chap. X, "{Nom du Chapitre}", {pages citées}.`  
 
 ## Post renvoyant à un texte
 
