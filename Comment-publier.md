@@ -88,8 +88,8 @@ Toutes les pages, à l'exception de celles du dossier *_posts/*, sont générés
 Les pages du dossier **_posts/** sont générés dans des sous-dossiers à la racine du site.  
 
 ### Exemples 
-`about.md` → `_site/about/index.html` (accessible via <https://aufhebung.fr/about/>).  
-`_posts/2017-07-11-le-fetichisme-de-la-marchandise.md` → `_site/2017-07-11-le-fetichisme-de-la-marchandise/index.html` (accessible via <https://aufhebung.fr/2017-07-le-fetichisme-de-la-marchandise/>).
+* `about.md` → `_site/about/index.html` (accessible via <https://aufhebung.fr/about/>).  
+* `_posts/2017-07-11-le-fetichisme-de-la-marchandise.md` → `_site/2017-07-11-le-fetichisme-de-la-marchandise/index.html` (accessible via <https://aufhebung.fr/2017-07-le-fetichisme-de-la-marchandise/>).
 
 La page d'accueil indexe automatiquement tous les fichiers du dossier *_posts/*.
 
