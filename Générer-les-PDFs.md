@@ -39,7 +39,7 @@ tandis que dans `misere-du-feminisme.md` :
 
 * `./img1.jpg` renvoie à `/textes/la-guerre-sociale/img1.jpg`
 
-Du coup, quand on génère un PDF, `pandoc` cherche les images dans */textes/la-guerre-sociale/* tandis que, lorsqu'on génère une page web, *jekyll* cherche les images dans */textes/la-guerre-sociale/misere-du-feminisme/* ; puisque `misere-du-feminisme/` est créé par *jekyll* mais qu'il n'existe pas en dehors de *_site/*, *pandoc* ne trouve pas les images et échoue à créer un PDF complet.
+Lorsqu'on génère un PDF, *pandoc* cherche les images dans `/textes/la-guerre-sociale/` ; tandis que, lorsqu'on génère une page web, *jekyll* cherche les images dans `/textes/la-guerre-sociale/misere-du-feminisme/` ; puisque le dossier `misere-du-feminisme/` est créé par *jekyll* dans `_site/` mais n'existe pas en dehors, *pandoc* ne trouve pas les images et échoue à créer un PDF complet.
 
 __Solution: faire des liens symboliques entre './misere\_du\_feminisme/\*jpg' et './\*jpg'__ : 
 ```
