@@ -39,7 +39,7 @@ tandis que dans `misere_du_feminisme.md` :
 
 * `./img1.jpg` renvoit à `textes/dominique_karamazov/img1.jpg`
 
-Du coup, quand on génère un PDF, `pandoc` cherche les images dans *textes/dominique_karamazov/misere_du_feminisme/* ; puisque ce dossier est généré par `jekyll` pour le site mais qu'il n'existe pas en dehors de *_site/*, `pandoc` ne trouve pas les images et échoue à créer un PDF complet.
+Du coup, quand on génère un PDF, `pandoc` cherche les images dans *textes/dominique_karamazov/* tandis que, lorsqu'on génère une page web, *jekyll* cherche les images dans *textes/dominique_karamazov/misere_du_feminisme/* ; puisque `misere_du_feminisme/` est créé par *jekyll* mais qu'il n'existe pas en dehors de *_site/*, *pandoc* ne trouve pas les images et échoue à créer un PDF complet.
 
 __Solution: faire des liens symboliques entre './misere\_du\_feminisme/\*jpg' et './\*jpg'__ : 
 ```
@@ -53,4 +53,4 @@ Comme l'on se sert des fichiers MD pour générer à la fois la page du site cor
 
 # Textes qui posent problème
 
-* *textes/dominique_karamazov/misere_du_feminisme.md* : problème avec les images réglé avec liens symboliques comme décrit dans [*Chemins d'accès aux images*](#chemins-dacc%C3%A8s-aux-images).
+* *textes/dominique_karamazov/misere_du_feminisme.md* : problème avec les images réglé avec liens symboliques comme décrit dans [*Chemins d'accès aux images*](#problème-des-chemins-daccès-aux-images).
