@@ -10,12 +10,12 @@ C'est donc tout naturellement que nous vous exhortons de n'utiliser que des syst
 
 Le travail direct sur le site s'effectue par l'intermédiaire de **git**. Il n'est pas nécessaire de connaître *git* en profondeur, il faut simplement en connaître les bases.
 
-1) Guide de démarrage très accessible : <https://rogerdudler.github.io/git-guide/><sup>0A</sup>
+1) Guide de démarrage très accessible : <https://rogerdudler.github.io/git-guide/><sup>1</sup>
 2) Allez plus loin : <https://git-scm.com/book/en/v2>
 
 ---
 
-_0A._ C'est avec ça que votre serviteur (qui écrit ses lignes) a appris *git* sur le tas.
+_1._ C'est avec ça que votre serviteur (qui écrit ses lignes) a appris *git* sur le tas.
 
 ### Terminologie
 
@@ -27,13 +27,13 @@ _0A._ C'est avec ça que votre serviteur (qui écrit ses lignes) a appris *git* 
 
 # Comment fonctionne le site
 
-Notre site utilise **jekyll**<sup>1A</sup>, un programme permettant de générer des pages web HTML (*.html*) à partir de simples fichiers texte formatés en Markdown (*.md*).  
+Notre site utilise **jekyll**<sup>2</sup>, un programme permettant de générer des pages web HTML (*.html*) à partir de simples fichiers texte formatés en Markdown (*.md*).  
 Le site est construit par *jekyll* dans le dossier **_site/**, qui contient donc effectivement tout ce que l'on voit lorsqu'on se rend à l'adresse <https://aufhebung.fr>.  
 Pour ce faire, *jekyll* utilise notamment les templates du dossier **_layouts/** et les bouts de page du dossier **_includes/**.
 
 ---
 
-*1A.* <https://jekyllrb.com/>
+*2.* <https://jekyllrb.com/>
 
 ## Génération des pages web
 
@@ -72,5 +72,5 @@ Pour qu'un lien vers votre texte apparaisse en page d'accueil, il faut donc publ
 
 ### Chemins d'accès aux images
 
-Voir [*Générer les PDFs*](./Générer-les-PDFs#Problème-des-chemins-daccès-aux-images).
+Voir ["Problème des chemins d'accès aux images" dans *Générer les PDFs*](./Générer-les-PDFs#Problème-des-chemins-daccès-aux-images).
 
