@@ -53,12 +53,22 @@ La page d'accueil indexe automatiquement tous les fichiers du dossier *_posts/*.
 Pour publier un article, il suffit donc de mettre votre fichier Markdown dans le dossier *_posts/*, nommé selon le format suivant : `_posts/{année}-{mois}-{jour}-{titre-de-l-article}.md`.  
 Exemple : `_posts/2017-09-17-livre-audio-la-guerre-civile-en-france-chapitre-1.md`.
 
+Il y a 4 types d'article, caractérisé par la variable `content_type` :
+* `book` : texte de la bibliothèque ;
+* `event` : annonce d'une conférence, d'une rencontre, etc...
+* `video` : publication d'une vidéo ;
+* `article` : article classique.
+
 ### Publier un texte
 
 Pour publier un texte, il suffit de mettre votre fichier Markdown dans le dossier *textes/*, nommé selon le format suivant : `textes/{prénom-nom}/{titre-de-l-article}.md`.  
 Exemple : `textes/guy-debord/notes-sur-la-question-des-immigrés.md`.  
 
 **NOTE** : il faut mettre à jour manuellement l'index de la bibliothèque (`textes/index.html`) pour que votre texte apparaisse sur la page <https://aufhebung.fr/textes/>.
+
+### Annoncer la publication d'un texte dans un article
+
+Pour qu'un lien vers votre texte apparaisse en page d'accueil, il faut donc publier un post correspondant.
 
 ### Chemins d'accès aux images
 
