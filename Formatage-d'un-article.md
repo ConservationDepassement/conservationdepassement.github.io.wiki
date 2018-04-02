@@ -1,58 +1,34 @@
 La meilleure technique pour ne rien oublier est de partir de la copie d'un fichier déjà existant.
 
+## Variables du header
+
+Chaque page comporte un header qui instruit *jekyll* afin de générer la page selon les bons paramètres.
+
+* `subtitle` : sous-titre de l'article, apparaît également en page d'accueil
+* `layout` : définit le type de page web ; toujours `post` pour les articles
+* `nav` : définit le look de la bar de navigation ; toujours `blog` pour les articles
+* `content_type` : type d'article :
+	* `book` : texte de la bibliothèque
+	* `event` : annonce d'une conférence, d'une rencontre, etc...
+	* `video` : publication d'une vidéo
+	* `article` : article classique
+* `thumbnail` : lien vers la petite image qui s'affiche en page d'accueil
+* `image` : lien vers l'image d'en-tête de l'article
+* `internal_custom_url` : lien de redirection vers une autre page ; le post renvoie alors àcette page lorsqu'on clique dessus en page d'accueil
+
 ## Article classique
 
-(exemple avec [**_posts/2017-10-09-l-heure-la-plus-sombre-87.md**](https://raw.githubusercontent.com/ResponSySS/responsyss.github.io/master/_posts/2017-10-09-l-heure-la-plus-sombre-87.md))
-
-```
----
-title: "L'Heure la Plus Sombre n° 87 – Émission du 9 octobre 2017"
-subtitle: "Vincent Lapierre reçoit Francis Cousin afin d’analyser le film Le Jeune Karl Marx réalisé par Raoul Peck."
-author: ERFM
-year: 2017
-month: 10
-day: 06
-layout: post
-nav: blog
-content_type: video
-thumbnail: /img/posts/2017-10-09-l-heure-la-plus-sombre-87/thumbnail.jpg
----
-
-[contenu de l'article]
-```
+Voir par exemple [**_posts/2017-10-09-l-heure-la-plus-sombre-87.md**](https://raw.githubusercontent.com/ResponSySS/responsyss.github.io/master/_posts/2017-10-09-l-heure-la-plus-sombre-87.md).
 
 Doit être nommé selon le format suivant : `_posts/{année}-{mois}-{jour}-{titre-de-l-article}.md`  
 Exemple :`_posts/2017-09-17-livre-audio-la-guerre-civile-en-france-chapitre-1.md`.
 
-### Type d'article
-
-Il y a 4 types d'article, caractérisé par la variable `content_type` :
-* `book` : texte de la bibliothèque ;
-* `event` : annonce d'une conférence, d'une rencontre, etc...
-* `video` : publication d'une vidéo ;
-* `article` : article classique.
-
 ### Extraits d'une œuvre
-
 
 
 ## Article renvoyant à un texte
 
-(exemple avec [**_posts/2017-12-03-misere-du-feminisme.md**](https://raw.githubusercontent.com/ResponSySS/responsyss.github.io/master/_posts/2017-12-03-misere-du-feminisme.md))
-
-```
----
-title: "Misère du Féminisme"
-subtitle: "publié dans <i>La Guerre Sociale</i> n° 2, 1978"
-author: "Dominique Karamazov"
-year: 2017
-month: 12
-day: 03
-content_type: book
-thumbnail: /img/posts/2017-12-03-misere-du-feminisme/thumbnail.jpg
-internal_custom_url: /textes/la-guerre-sociale/misere-du-feminisme/
----
-```
+Voir par exemple [**_posts/2017-12-03-misere-du-feminisme.md**](https://raw.githubusercontent.com/ResponSySS/responsyss.github.io/master/_posts/2017-12-03-misere-du-feminisme.md).
 
 L'article doit être de type `book` : `content_type: book`.  
 `internal_custom_url` renvoie à la page du texte ; ici, ça renvoie à <https://aufhebung.fr/textes/la-guerre-sociale/misere-du-feminisme/>.
