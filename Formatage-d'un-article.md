@@ -4,17 +4,17 @@ La meilleure technique pour ne rien oublier est de partir de la copie d'un fichi
 
 Chaque page comporte un header qui instruit *jekyll* afin de générer la page selon les bons paramètres.
 
-* `subtitle` : **sous-titre** de l'article et **description de page d'accueil**
+* `subtitle` : **sous-titre** du post et **description de page d'accueil**
 * `layout` : définit le type de page web ; **toujours `post` pour les articles**
 * `nav` : définit le look de la **bar de navigation** ; **toujours `blog` pour les articles**
-* `content_type` : **type** d'article :
+* `content_type` : **type** de post :
 	* `book` : texte de la bibliothèque
 	* `event` : annonce d'une conférence, d'une rencontre, etc...
 	* `video` : publication d'une vidéo
 	* `article` : article classique
-* `thumbnail` : lien vers l'**image-vignette qui s'affiche en page d'accueil**
-* `image` : lien vers l'**image d'en-tête** de l'article
-* `internal_custom_url` : **lien de redirection** vers une autre page ; le post renvoie alors àcette page lorsqu'on clique dessus en page d'accueil
+* `thumbnail` : lien vers l'**image-vignette qui s'affiche en page d'accueil** ; doit faire(idéalement) environ 200×258px
+* `image` : lien vers l'**image d'en-tête** du post
+* `internal_custom_url` : **lien de redirection** vers une autre page ; le post renvoie alors à cette page lorsqu'on clique dessus en page d'accueil
 
 ## Article classique
 
@@ -26,7 +26,7 @@ Exemple :`_posts/2017-09-17-livre-audio-la-guerre-civile-en-france-chapitre-1.md
 ### Extraits d'une œuvre
 
 
-## Article renvoyant à un texte
+## Post renvoyant à un texte
 
 Voir par exemple [**_posts/2017-12-03-misere-du-feminisme.md**](https://raw.githubusercontent.com/ResponSySS/responsyss.github.io/master/_posts/2017-12-03-misere-du-feminisme.md).
 
