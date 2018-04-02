@@ -48,4 +48,4 @@ Comme l'on se sert des fichiers MD pour générer à la fois la page du site cor
 
 # Textes qui posent problème
 
-* *textes/dominique_karamazov/misere_du_feminisme.md* : problème avec les images réglé avec liens symboliques comme décrit dans *Chemins d'accès aux images*
+* *textes/dominique_karamazov/misere_du_feminisme.md* : problème avec les images réglé avec liens symboliques comme décrit dans [*Chemins d'accès aux images*](#chemins-dacc%C3%A8s-aux-images).
