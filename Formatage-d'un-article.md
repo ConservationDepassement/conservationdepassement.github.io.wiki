@@ -30,5 +30,18 @@ Il y a 4 types d'article, caractérisé par la variable `content_type` :
 (exemple avec [**_posts/2017-12-03-misere-du-feminisme.md**](https://raw.githubusercontent.com/ResponSySS/responsyss.github.io/master/_posts/2017-12-03-misere-du-feminisme.md))
 
 ```
-
+---
+title: "Misère du Féminisme"
+subtitle: "publié dans <i>La Guerre Sociale</i> n° 2, 1978"
+author: "Dominique Karamazov"
+year: 2017
+month: 12
+day: 03
+content_type: book
+thumbnail: /img/posts/2017-12-03-misere-du-feminisme/thumbnail.jpg
+internal_custom_url: /textes/la-guerre-sociale/misere-du-feminisme/
+---
 ```
+
+L'article doit être de type `book` : `content_type: book`.  
+`internal_custom_url` renvoie à la page du texte ; ici, ça renvoie à <//aufhebung.fr/textes/la-guerre-sociale/misere-du-feminisme/>
