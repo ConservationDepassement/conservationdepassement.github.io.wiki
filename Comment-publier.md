@@ -3,7 +3,7 @@
 
 Nous affirmons ici-même et sans détour que **l'universalisme numérique du logiciel libre constitue le premier grand acte de communisation à l'échelle mondiale**.  
 C'est donc tout naturellement que nous vous exhortons de n'utiliser que des systèmes d'exploitation et des logiciels libres. Ni MacOS, ni Windaube (aussi appelé par erreur "Windows") ne sont des options viables et sérieuses.  
-Pour cela, *Ubuntu* est un bon point de départ : <ubuntu.fr>.
+Pour cela, *Ubuntu* est un bon point de départ : <https://ubuntu-fr.org>.
 
 ### Outils nécessaires
 
