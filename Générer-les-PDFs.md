@@ -33,11 +33,11 @@ textes/dominique_karamazov/img2.jpg
 ```
 
 Par conséquent, dans `misere_du_feminisme/index.html` :
-* `./img1.jpg` renverra à `/textes/dominique_karamazov/misere_du_feminisme/img1.jpg`
+* `./img1.jpg` renvoit à `/textes/dominique_karamazov/misere_du_feminisme/img1.jpg`
 
 tandis que dans `misere_du_feminisme.md` :
 
-* `./img1.jpg` renverra à `textes/dominique_karamazov/img1.jpg`
+* `./img1.jpg` renvoit à `textes/dominique_karamazov/img1.jpg`
 
 Du coup, quand on génère un PDF, `pandoc` cherche les images dans *textes/dominique_karamazov/misere_du_feminisme/* ; puisque ce dossier est généré par `jekyll` pour le site mais qu'il n'existe pas en dehors de *_site/*, `pandoc` ne trouve pas les images et échoue à créer un PDF complet.
 
