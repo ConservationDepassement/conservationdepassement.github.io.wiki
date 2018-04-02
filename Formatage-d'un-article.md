@@ -46,3 +46,7 @@ Voir par exemple [**_posts/2017-12-03-misere-du-feminisme.md**](https://raw.gith
 * L'article doit être de type `book` :  
 `content_type: book`
 * `internal_custom_url` renvoie à la page du texte ; ici, ça renvoie à <https://aufhebung.fr/textes/la-guerre-sociale/misere-du-feminisme/>
+
+## Avant de publier
+
+Faire un tour vers le [pense-bête](./Pense-bête-:-nouvelle-publication.md) !
