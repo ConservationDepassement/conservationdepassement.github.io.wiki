@@ -12,7 +12,7 @@ Chaque page comporte un header qui instruit *jekyll* afin de générer la page s
 	* `event` : annonce d'une conférence, d'une rencontre, etc...
 	* `video` : publication d'une vidéo
 	* `article` : article classique
-* `thumbnail` : lien vers la petite **image qui s'affiche en page d'accueil**
+* `thumbnail` : lien vers l'**image-vignette qui s'affiche en page d'accueil**
 * `image` : lien vers l'**image d'en-tête** de l'article
 * `internal_custom_url` : **lien de redirection** vers une autre page ; le post renvoie alors àcette page lorsqu'on clique dessus en page d'accueil
 
