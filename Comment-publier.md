@@ -2,8 +2,11 @@
 ### Dictature du prolétariat numérique
 
 Nous affirmons ici-même et sans détour que **l'universalisme numérique du logiciel libre constitue le premier grand acte de communisation à l'échelle mondiale**.  
-C'est donc tout naturellement que nous vous exhortons de n'utiliser que des systèmes d'exploitation et des logiciels libres. Ni MacOS, ni Windaube (aussi appelé par erreur "Windows") ne sont des options viables et sérieuses.  
-Pour cela, *Ubuntu* est un bon point de départ : <https://ubuntu-fr.org>.
+C'est donc tout naturellement que nous vous exhortons de n'utiliser que des systèmes d'exploitation<sup>1A</sup> et des logiciels libres. Ni MacOS, ni Windaube (aussi appelé par erreur "Windows") ne sont des options viables et sérieuses.  
+
+---
+
+*1A.* Pour cela, **Ubuntu** est un bon point de départ : <https://ubuntu-fr.org>.
 
 ### Outils nécessaires
 
@@ -14,7 +17,7 @@ Le travail direct sur le site s'effectue par l'intermédiaire de **git**. Il n'e
 
 ---
 
-_1._ C'est avec ça que votre serviteur (qui écrit ses lignes) a appris *git* sur le tas.
+_1B._ C'est avec ça que votre serviteur (qui écrit ses lignes) a appris *git* sur le tas.
 
 ### Terminologie
 
