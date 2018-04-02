@@ -6,8 +6,9 @@
 `title:    "{Nom de la Série ou du Chapitre} (partie X)"`    
 `subtitle: "Extraits du chapitre X de <i>{Titre de l'Œuvre}</i>."`.  
 Toujours mettre la référence bibliographique en bas du post :  
-`{Prénom Nom}, *{Titre de l'Œuvre}* [(date d'origine)], {édition}, {date}.    
-Extraits du chap. X, "{Nom du Chapitre}", {pages citées}.`  
+```{Prénom Nom}, *{Titre de l'Œuvre}* [(date d'origine)], {édition}, {date}.    
+Extraits du chap. X, "{Nom du Chapitre}", {pages citées}.
+```  
 Exemple : <http://aufhebung.fr/2018-02-l-entraide-parmi-les-sauvages/>
 * Les images dont se sert un texte doivent se trouver dans *./{NOM_DU_TEXTE}/* par rapport à *{NOM_DU_TEXTE}.md*
     * en effet, `jekyll` créé l'*index.html* dans le dossier *{NOM_DU_TEXTE}/*
