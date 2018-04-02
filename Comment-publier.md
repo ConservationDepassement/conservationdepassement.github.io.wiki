@@ -1,8 +1,8 @@
 ## Préambule
 ### Dictature du prolétariat numérique
 
-Nous affirmons ici-même et sans détour que l'universalisme numérique du logiciel libre constitue le premier grand acte de communisation à l'échelle mondiale.  
-C'est donc tout naturellement que nous vous exortons de n'utiliser que des systèmes d'exploitation et des logiciels libres. Ni MacOS, ni Windaube (aussi appelé Windows) ne sont des options viables et sérieuses.
+Nous affirmons ici-même et sans détour que **l'universalisme numérique du logiciel libre constitue le premier grand acte de communisation à l'échelle mondiale**.  
+C'est donc tout naturellement que nous vous exortons à n'utiliser que des systèmes d'exploitation et des logiciels libres. Ni MacOS, ni Windaube (aussi appelé par erreur "Windows") ne sont des options viables et sérieuses.
 
 ### Outils
 
@@ -17,13 +17,13 @@ _1._ C'est avec ça que votre serviteur (qui écrit ses lignes) a appris *git* s
 
 ### Terminologie
 
-Post
+*Post*
 : 	Se dit d'un article publié sous le dossier *_posts/*	
 
-Texte
+*Texte*
 : 	Se dit d'une page publiée sous le dossier *textes/*
 
-Page
+*Page*
 : 	Se dit d'une page web quelconque.
 
 # Comment fonctionne le site
