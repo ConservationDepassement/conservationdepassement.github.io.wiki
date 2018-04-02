@@ -32,10 +32,10 @@ textes/dominique_karamazov/img2.jpg
 [etc.]
 ```
 
-Par conséquent, dans `/textes/dominique_karamazov/misere_du_feminisme/index.html` :
+Par conséquent, dans `misere_du_feminisme/index.html` :
 * `./img1.jpg` renverra à `/textes/dominique_karamazov/misere_du_feminisme/img1.jpg`
 
-tandis que dans `textes/dominique_karamazov/misere_du_feminisme.md` :
+tandis que dans `misere_du_feminisme.md` :
 
 * `./img1.jpg` renverra à `textes/dominique_karamazov/img1.jpg`
 
