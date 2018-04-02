@@ -85,7 +85,7 @@ Pour ce faire, *jekyll* utilise les templates du dossier *_layouts/* et les bout
 Toutes les pages, à l'exception de celles du dossier *_posts/*, sont générés en *index.html* dans un sous-dossier éponyme.    
 Exemple : `about.md` -> `_site/about/index.html`.  
 Les pages du dossier *_posts/* sont générés dans des sous-dossiers à la racine du site.  
-Exemple : `_posts/2017-07-10-de-l-alienation-des-communautes-primitives.md` ->  `_site/2017-07-de-l-alienation-des-communautes-primitives/index.html`.
+Exemple : `_posts/2017-07-10-de-l-alienation.md` ->  `_site/2017-07-de-l-alienation/index.html`.
 
 La page d'accueil est issue d'une template spéciale, *index.html*.
 
