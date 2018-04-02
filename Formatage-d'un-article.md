@@ -44,4 +44,4 @@ internal_custom_url: /textes/la-guerre-sociale/misere-du-feminisme/
 ```
 
 L'article doit être de type `book` : `content_type: book`.  
-`internal_custom_url` renvoie à la page du texte ; ici, ça renvoie à <//aufhebung.fr/textes/la-guerre-sociale/misere-du-feminisme/>
+`internal_custom_url` renvoie à la page du texte ; ici, ça renvoie à <https://aufhebung.fr/textes/la-guerre-sociale/misere-du-feminisme/>
