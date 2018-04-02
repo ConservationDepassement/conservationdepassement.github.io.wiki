@@ -82,12 +82,22 @@ Notre site utilise **jekyll**<sup>1A</sup>, un programme permettant de générer
 Le site est construit par *jekyll* dans le dossier **_site/**, qui contient donc effectivement tout ce que l'on voit lorsqu'on se rend à l'adresse <https://aufhebung.fr>.  
 Pour ce faire, *jekyll* utilise les templates du dossier **_layouts/** et les bouts de page du dossier **_includes/**.
 
+## Génération des pages web
+
 Toutes les pages, à l'exception de celles du dossier *_posts/*, sont générés en **index.html** dans un sous-dossier éponyme.    
 Exemple : `about.md` → `_site/about/index.html` (accessible via <https://aufhebung.fr/about/>).  
 Les pages du dossier **_posts/** sont générés dans des sous-dossiers à la racine du site.  
 Exemple : `_posts/2017-07-11-le-fetichisme-de-la-marchandise.md` → `_site/2017-07-11-le-fetichisme-de-la-marchandise/index.html` (accessible via <https://aufhebung.fr/2017-07-le-fetichisme-de-la-marchandise/>).
 
 La page d'accueil indexe automatiquement tous les fichiers du dossier *_posts/*.
+
+### Chemins d'accès aux images
+
+Par conséquent, les images d'un texte *il_a_pété.md* 
+
+
+*je_lai_entendu_faire_prout.jpg*
+
 
 
 
