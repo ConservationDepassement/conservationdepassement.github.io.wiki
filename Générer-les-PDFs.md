@@ -16,7 +16,7 @@ Voir `make help`.
 
 *(exemple avec __textes/la-guerre-sociale/misere-du-feminisme.md__)*
 
-Les tags `<img>` des fichiers HTML sont relatifs au répertoire de *index.html*:  
+Les tags `<img>` des fichiers HTML sont relatifs au répertoire de *index.html* :  
  ```
 /textes/la-guerre-sociale/misere-du-feminisme/index.html
 /textes/la-guerre-sociale/misere-du-feminisme/img1.jpg
@@ -24,11 +24,11 @@ Les tags `<img>` des fichiers HTML sont relatifs au répertoire de *index.html*:
 [...]
 ```
 
-En revanche, les balises images MD sont relatifs au répertoire du fichier MD:  
+En revanche, les balises images MD sont relatifs au répertoire du fichier MD :  
 ```        
 textes/la-guerre-sociale/misere-du-feminisme.md
-textes/dominique_karamazov/img1.jpg
-textes/dominique_karamazov/img2.jpg
+textes/la-guerre-sociale/img1.jpg
+textes/la-guerre-sociale/img2.jpg
 [...]
 ```
 
@@ -37,9 +37,9 @@ Par conséquent, dans `misere-du-feminisme/index.html` :
 
 tandis que dans `misere-du-feminisme.md` :
 
-* `./img1.jpg` renvoit à `/textes/dominique_karamazov/img1.jpg`
+* `./img1.jpg` renvoit à `/textes/la-guerre-sociale/img1.jpg`
 
-Du coup, quand on génère un PDF, `pandoc` cherche les images dans */textes/dominique_karamazov/* tandis que, lorsqu'on génère une page web, *jekyll* cherche les images dans */textes/la-guerre-sociale/misere-du-feminisme/* ; puisque `misere-du-feminisme/` est créé par *jekyll* mais qu'il n'existe pas en dehors de *_site/*, *pandoc* ne trouve pas les images et échoue à créer un PDF complet.
+Du coup, quand on génère un PDF, `pandoc` cherche les images dans */textes/la-guerre-sociale/* tandis que, lorsqu'on génère une page web, *jekyll* cherche les images dans */textes/la-guerre-sociale/misere-du-feminisme/* ; puisque `misere-du-feminisme/` est créé par *jekyll* mais qu'il n'existe pas en dehors de *_site/*, *pandoc* ne trouve pas les images et échoue à créer un PDF complet.
 
 __Solution: faire des liens symboliques entre './misere\_du\_feminisme/\*jpg' et './\*jpg'__ : 
 ```
@@ -49,7 +49,7 @@ ln -s misere-du-feminisme/* .
 
 ## De l'utilisation des chemins absolus
 
-Comme l'on se sert des fichiers MD pour générer à la fois la page du site correspondante avec Jekyll et un PDF/EPUB avec `pandoc`, il faut que les chemins d'accès soient valides pour les deux environnement (serveur distant où sera publié le site et système local où seront générés les PDFs/EPUBs), ce qui implique donc de ne pas utiliser des chemins relatifs comme `/textes/la-guerre-sociale/misere-du-feminisme/img1.jpg`, puisque cela reviendrait à dire que `pandoc` doit trouver l'image dans un dossier du système *local* qui s'appelerait `/textes/dominique_karamazov/`.
+Comme l'on se sert des fichiers MD pour générer à la fois la page du site correspondante avec Jekyll et un PDF/EPUB avec `pandoc`, il faut que les chemins d'accès soient valides pour les deux environnement (serveur distant où sera publié le site et système local où seront générés les PDFs/EPUBs), ce qui implique donc de ne pas utiliser des chemins relatifs comme `/textes/la-guerre-sociale/misere-du-feminisme/img1.jpg`, puisque cela reviendrait à dire que `pandoc` doit trouver l'image dans un dossier du système *local* qui s'appelerait `/textes/la-guerre-sociale/`.
 
 # Textes qui posent problème
 
