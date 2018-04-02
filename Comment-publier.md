@@ -93,13 +93,7 @@ La page d'accueil indexe automatiquement tous les fichiers du dossier *_posts/*.
 
 ### Chemins d'accès aux images
 
-Par conséquent, les images d'un texte *il_a_pété.md* 
-
-
-*je_lai_entendu_faire_prout.jpg*
-
-
-
+Voir [*Générer les PDFs*](./Générer-les-PDFs#Problème-des-chemins-daccès-aux-images).
 
 ---
 

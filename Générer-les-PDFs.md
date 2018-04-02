@@ -54,4 +54,4 @@ Cela implique donc de ne pas utiliser des chemins comme `/textes/la-guerre-socia
 
 # Textes qui posent problème
 
-* *textes/la-guerre-sociale/misere-du-feminisme.md* : problème avec les images réglé avec liens symboliques comme décrit dans [*Chemins d'accès aux images*](#problème-des-chemins-daccès-aux-images).
+* *textes/la-guerre-sociale/misere-du-feminisme.md* : problème avec les images réglé avec liens symboliques comme décrit dans ["Problème des chemins d'accès aux images"](#problème-des-chemins-daccès-aux-images).
