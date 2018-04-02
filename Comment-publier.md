@@ -36,7 +36,6 @@ aufhebung.fr/
 │   ├── ...
 │   ├── aufhebung_logo.png
 │   ├── bibliotheque
-│   │   ├── dominique_karamazov
 │   │   ├── friedrich_engels
 │   │   │   └── ...
 │   │   └── ...
@@ -49,19 +48,14 @@ aufhebung.fr/
 ├── _includes
 │   ├── footer.html
 │   ├── head.html
-│   ├── navbar-about.html
 │   └── ...
 ├── index.html
 ├── _layouts
 │   ├── page.html
 │   └── post.html
-├── Makefile
-├── _plugins
-│   └── ...
 ├── _posts
 │   ├── 2017-07-10-de-l-alienation-des-communautes-primitives.md
 │   └── ...
-├── README.md
 ├── _site
 │   ├── 2017-07-de-l-alienation-des-communautes-primitives
 │   ├── ...
