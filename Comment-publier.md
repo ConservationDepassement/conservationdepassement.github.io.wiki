@@ -11,6 +11,8 @@ Le travail direct sur le site s'effectue par l'intermédiaire de **git**. Il n'e
 1) Guide de démarrage très accessible : <https://rogerdudler.github.io/git-guide/><sup>1</sup>
 2) Allez plus loin : <https://git-scm.com/book/en/v2>
 
+---
+
 _1._ C'est avec ça que votre serviteur (qui écrit ses lignes) a appris *git* sur le tas.
 
 ### Terminologie
