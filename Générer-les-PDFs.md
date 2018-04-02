@@ -1,4 +1,4 @@
-S'appuie sur `pdc_gen.sh` (https://github.com/ResponSySS/pdc_gen) pour générer récursivement les fichiers PDF/EPUB/etc. correpondants aux fichiers MD trouvés grâce à `find` et `pandoc`.
+S'appuie sur `pdc-gen.sh` (https://github.com/ResponSySS/pdc-gen) pour générer récursivement les fichiers PDF/EPUB/etc. correpondants aux fichiers MD trouvés grâce à `find` et `pandoc`.
 
 Quelques règles pour que cela fonctionne bien:
 * éviter les blocks HTML
@@ -10,7 +10,7 @@ Voir `make help`.
 
 # Table des matières
 
-* peut être générée si `toc: true` et `lang: fr` sont précisés dans le header YAML du MD
+* peut être générée si `toc: true` et `lang: fr` sont précisés dans le header YAML
 
 # Problème des chemins d'accès aux images
 
@@ -43,8 +43,8 @@ Lorsqu'on génère un PDF, *pandoc* cherche les images dans `/textes/la-guerre-s
 
 __Solution: faire des liens symboliques entre './misere\_du\_feminisme/\*jpg' et './\*jpg'__ : 
 ```
-cd textes/la-guerre-sociale/
-ln -s misere-du-feminisme/* .
+$ cd textes/la-guerre-sociale/
+$ ln -s misere-du-feminisme/* .
 ```
 
 ## De l'utilisation des chemins absolus
