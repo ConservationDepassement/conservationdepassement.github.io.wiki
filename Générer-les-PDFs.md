@@ -18,9 +18,9 @@ Voir `make help`.
 
 Les tags `<img>` des fichiers HTML sont relatifs au répertoire de *index.html* :  
  ```
-/textes/la-guerre-sociale/misere-du-feminisme/index.html
-/textes/la-guerre-sociale/misere-du-feminisme/img1.jpg
-/textes/la-guerre-sociale/misere-du-feminisme/img2.jpg
+textes/la-guerre-sociale/misere-du-feminisme/index.html
+textes/la-guerre-sociale/misere-du-feminisme/img1.jpg
+textes/la-guerre-sociale/misere-du-feminisme/img2.jpg
 [...]
 ```
 
