@@ -34,7 +34,7 @@ Voir par exemple [**_posts/2018-01-11-la-guerre-d-espagne-partie-1.md**](https:/
 
 * Dans le cas d'un extrait, le post est formaté comme suit :   
 `title:    "{Nom de la Série ou du Chapitre} (partie X)"`    
-`subtitle: "Extraits du chapitre X de <i>{Titre de l'Œuvre}</i>."`.  
+`subtitle: "Extraits du chapitre X de <i>{Titre de l'Œuvre}</i>."`  
 Toujours mettre la référence bibliographique en bas du post :  
 `{Prénom Nom}, *{Titre de l'Œuvre}* [(date d'origine)], {édition}, {date}.    
 Extraits du chap. X, "{Nom du Chapitre}", {pages citées}.`  
@@ -43,5 +43,6 @@ Extraits du chap. X, "{Nom du Chapitre}", {pages citées}.`
 
 Voir par exemple [**_posts/2017-12-03-misere-du-feminisme.md**](https://raw.githubusercontent.com/ResponSySS/responsyss.github.io/master/_posts/2017-12-03-misere-du-feminisme.md).
 
-* L'article doit être de type `book` : `content_type: book`
+* L'article doit être de type `book` :  
+`content_type: book`
 * `internal_custom_url` renvoie à la page du texte ; ici, ça renvoie à <https://aufhebung.fr/textes/la-guerre-sociale/misere-du-feminisme/>
