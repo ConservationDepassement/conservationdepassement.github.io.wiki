@@ -14,7 +14,7 @@ Voir `make help`.
 
 # Problème des chemins d'accès aux images
 
-*(exemple avec _textes/la-guerre-sociale/misere-du-feminisme.md_)*
+*(exemple avec __textes/la-guerre-sociale/misere-du-feminisme.md__)*
 
 Les tags `<img>` des fichiers HTML sont relatifs au répertoire de *index.html*:  
  ```
