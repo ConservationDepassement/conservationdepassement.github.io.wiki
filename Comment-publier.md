@@ -1,4 +1,4 @@
-## 0. Préambule
+## Préambule
 ### Dictature du prolétariat numérique
 
 Nous affirmons ici-même et sans détour que **l'universalisme numérique du logiciel libre constitue le premier grand acte de communisation à l'échelle mondiale**.  
