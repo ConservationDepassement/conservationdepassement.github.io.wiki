@@ -5,7 +5,7 @@
 Lorsque le site est construit dans **_site/** (`$ bundle exec jekyll build`), *jekyll* convertit tous les liens en liens absolus. Aucun soucis à se faire à priori.  
 Cependant, lorsque le site est hébergé sur le serveur local (`$ bundle exec jekyll serve`), **les liens vers les images restent les mêmes dans la page *MD* et dans la page *HTML* alors que la page *HTML* est déplacé dans un sous-dossier** par rapport aux images.
 
-```
+```bash
 # textes/la-guerre-sociale/
 misere-du-feminisme.md
 img1.jpg
