@@ -21,9 +21,9 @@ On ne peut pas utiliser de liens absolus pour les images car ils sont illisibles
 ### `ln -s`
 
 Il faut donc :
-* créer un sous-dossier éponyme à la page, comme *jekyll* le fait
-* mettre les images de la page dans ce dossier
-* créer des liens symboliques entre les fichiers du sous-dossier et le présent dossier
+1. créer un sous-dossier éponyme à la page, comme *jekyll* le fait
+2. mettre les images de la page dans ce dossier
+3. créer des liens symboliques entre les fichiers du sous-dossier et le présent dossier
 
 ```bash
 $ cd textes/la-guerre-sociale/
