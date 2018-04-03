@@ -55,7 +55,7 @@ La page d'accueil indexe automatiquement tous les fichiers du dossier *_posts/*.
 
 **NOTE** : un des administrateurs principaux est un gros maniaque, mais ne vous inquiétez pas, c'est pour le bien de tous !
 
-Voir : [Formatage d'un article](./Formatage-d'un-article).
+Voir : [Formatage d'un article](./Formatage-d'une-page).
 
 ### Annoncer la publication d'un texte dans un article
 
