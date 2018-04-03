@@ -10,7 +10,7 @@ Toujours mettre la référence bibliographique en bas du post :
 `{Prénom Nom}, *{Titre de l'Œuvre}* [(date d'origine)], {édition}, {date}.    
 Extraits du chap. X, "{Nom du Chapitre}", {pages citées}.`  
 Exemple : <http://aufhebung.fr/2018-02-l-entraide-parmi-les-sauvages/>
-* Les images dont se sert une page doivent se trouver à la fois dans `./` et dans `./{titre-de-la-page}/` par rapport à `{titre-de-la-page}.md` pour le bon fonctionnement du serveur local (`$ bundle exec jekyll serve`)
+* Les images dont se sert une page doivent se trouver à la fois dans `./` et dans `./{titre-de-la-page}/` par rapport à `{titre-de-la-page}.md` pour le bon fonctionnement du serveur local
     * Les raisons à cela sont expliquées dans [*Images dans les pages*](./Images-dans-les-pages)
 * Personnaliser l'image associée à la page lorsqu'elle sera partagé (image OpenGraph `og:image`) sur les réseaux sociaux en utilisant la variable `image` ou (si le texte n'a pas d'image) `thumbnail` (qui est donc la même variable que pour l'image-vignette de page d'accueil)
     * La valeur de `thumbnail` et d'`image` doit être un **chemin relatif depuis la racine** du site (comme `/textes/soral/il-a-pété/je-l-ai-entendu-faire-prout.jpg`)
