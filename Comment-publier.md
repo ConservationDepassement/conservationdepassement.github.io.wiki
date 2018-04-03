@@ -10,7 +10,7 @@ C'est donc tout naturellement que nous vous exhortons de n'utiliser que des syst
 
 Le travail direct sur le site s'effectue par l'intermédiaire de **git** et de la plateforme **GitHub**. Il n'est pas nécessaire de connaître *git* en profondeur, il faut simplement en connaître les bases.
 
-1) Guide de démarrage très accessible : <https://rogerdudler.github.io/git-guide/><sup>1</sup>
+1) Guide de démarrage très accessible : <https://rogerdudler.github.io/git-guide/><sup> 1</sup>
 2) Allez plus loin : <https://git-scm.com/book/en/v2>
 
 ---
@@ -30,7 +30,7 @@ _1._ C'est avec ça que votre serviteur (qui écrit ses lignes) a appris *git* s
 
 # Comment fonctionne le site
 
-Notre site utilise **jekyll**<sup>2</sup>, un programme permettant de générer des pages web HTML (*.html*) à partir de simples fichiers texte formatés en Markdown (*.md*).  
+Notre site utilise **jekyll**<sup> 2</sup>, un programme permettant de générer des pages web HTML (*.html*) à partir de simples fichiers texte formatés en Markdown (*.md*).  
 Le site est construit par *jekyll* dans le dossier **_site/**, qui contient donc effectivement tout ce que l'on voit lorsqu'on se rend à l'adresse <https://aufhebung.fr>.  
 Pour ce faire, *jekyll* utilise notamment les templates du dossier **_layouts/** et les bouts de page du dossier **_includes/**.
 
