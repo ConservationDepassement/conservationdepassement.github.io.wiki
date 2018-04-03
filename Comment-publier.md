@@ -77,4 +77,4 @@ L'hébergement local avec *jekyll* créé cependant quelques problèmes. Pour pl
 # Avant de publier
 
 * Faire un tour vers le [pense-bête](./Pense-bête-:-nouvelle-publication) !
-* Dans le doute, toujours copier aux moindres détails ce qui existe déjà.
+* Dans le doute, toujours copier jusque dans les moindres détails ce qui existe déjà.
