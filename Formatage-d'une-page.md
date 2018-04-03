@@ -39,12 +39,6 @@ Toujours mettre la référence bibliographique en bas du post :
 `{Prénom Nom}, *{Titre de l'Œuvre}* [(date d'origine)], {édition}, {date}.    
 Extraits du chap. X, "{Nom du Chapitre}", {pages citées}.`  
 
-## Texte
-
-Voir par exemple **[textes/internationale-situationniste/de-la-misère-en-milieu-étudiant.md](https://raw.githubusercontent.com/ResponSySS/responsyss.github.io/master/textes/internationale-situationniste/de-la-misère-en-milieu-étudiant.md)**.
-
-
-
 ## Post renvoyant à un texte
 
 Voir par exemple **[_posts/2017-12-03-misere-du-feminisme.md](https://raw.githubusercontent.com/ResponSySS/responsyss.github.io/master/_posts/2017-12-03-misere-du-feminisme.md)**.
@@ -52,6 +46,20 @@ Voir par exemple **[_posts/2017-12-03-misere-du-feminisme.md](https://raw.github
 * L'article doit être de type `book` :  
 `content_type: book`
 * `internal_custom_url` renvoie à la page du texte ; ici, ça renvoie à <https://aufhebung.fr/textes/la-guerre-sociale/misere-du-feminisme/>
+
+## Texte
+
+Voir par exemple **[textes/internationale-situationniste/de-la-misère-en-milieu-étudiant.md](https://raw.githubusercontent.com/ResponSySS/responsyss.github.io/master/textes/internationale-situationniste/de-la-misère-en-milieu-étudiant.md)**.
+
+* Doit être nommé selon le format suivant :  
+`textes/{prénom}-{nom}/{titre-de-l-article}.md`  
+Exemple :`textes/internationale-situationniste/de-la-misère-en-milieu-étudiant.md`.
+* Variables obligatoires :
+	* `title`
+	* `author`
+	* `year`
+	* `layout: post`
+	* `nav: textes`
 
 ## Avant de publier
 
