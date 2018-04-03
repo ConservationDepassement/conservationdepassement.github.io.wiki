@@ -20,10 +20,10 @@ _1._ C'est avec ça que votre serviteur (qui écrit ses lignes) a appris *git* s
 ### Terminologie
 
 *Article*
-: 	Se dit d'une page publiée sous le dossier `_posts/`	
+: 	Se dit d'une page publiée sous le dossier **_posts/**
 
 *Texte*
-: 	Se dit d'une page publiée sous le dossier `textes/`
+: 	Se dit d'une page publiée sous le dossier **textes/**
 
 *Post*
 : 	Se dit à la fois d'un article et d'un texte.
@@ -34,7 +34,7 @@ Notre site utilise **jekyll**<sup>2</sup>, un programme permettant de générer 
 Le site est construit par *jekyll* dans le dossier **_site/**, qui contient donc effectivement tout ce que l'on voit lorsqu'on se rend à l'adresse <https://aufhebung.fr>.  
 Pour ce faire, *jekyll* utilise notamment les templates du dossier **_layouts/** et les bouts de page du dossier **_includes/**.
 
-Lorsque les fichiers sont uploadés (`git push`) dans le répertoire GitHub, GitHub se charge de lancer *jekyll* pour générer le site ; il n'y a donc pas besoin d'installer *jekyll* pour créé sa propre page (et tant mieux).
+Lorsque les fichiers sont uploadés (`$ git push`) dans le répertoire GitHub, GitHub se charge de lancer *jekyll* pour générer le site ; il n'y a donc pas besoin d'installer *jekyll* pour créé sa propre page (et tant mieux).
 
 ---
 
