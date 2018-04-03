@@ -16,11 +16,9 @@ Chaque page comporte un header qui instruit *jekyll* afin de générer la page s
 * `image` : lien vers l'**image d'en-tête** du post
 * `internal_custom_url` : **lien de redirection** vers une autre page ; le post renvoie alors à cette page lorsqu'on clique dessus en page d'accueil
 
-Les images associés à un post doivent être dans le dossier :  
-`img/posts/{année}-{mois}-{jour}-{titre-de-l-article}/`  
-Exemple :`img/posts/2018-01-11-la-guerre-d-espagne-partie-1/header.jpg`.
+## Article
 
-## Article classique
+### Article classique
 
 Voir par exemple **[_posts/2017-10-09-l-heure-la-plus-sombre-87.md](https://raw.githubusercontent.com/ResponSySS/responsyss.github.io/master/_posts/2017-10-09-l-heure-la-plus-sombre-87.md)**.
 
@@ -28,7 +26,7 @@ Voir par exemple **[_posts/2017-10-09-l-heure-la-plus-sombre-87.md](https://raw.
 `_posts/{année}-{mois}-{jour}-{titre-de-l-article}.md`  
 Exemple :`_posts/2017-09-17-livre-audio-la-guerre-civile-en-france-chapitre-1.md`.
 
-### Extraits d'une œuvre
+#### Extraits d'une œuvre
 
 Voir par exemple **[_posts/2018-01-11-la-guerre-d-espagne-partie-1.md](https://raw.githubusercontent.com/ResponSySS/responsyss.github.io/master/_posts/2018-01-11-la-guerre-d-espagne-partie-1.md)**.
 
@@ -39,13 +37,19 @@ Toujours mettre la référence bibliographique en bas du post :
 `{Prénom Nom}, *{Titre de l'Œuvre}* [(date d'origine)], {édition}, {date}.    
 Extraits du chap. X, "{Nom du Chapitre}", {pages citées}.`  
 
-## Post renvoyant à un texte
+### Post renvoyant à un texte
 
 Voir par exemple **[_posts/2017-12-03-misere-du-feminisme.md](https://raw.githubusercontent.com/ResponSySS/responsyss.github.io/master/_posts/2017-12-03-misere-du-feminisme.md)**.
 
 * L'article doit être de type `book` :  
 `content_type: book`
 * `internal_custom_url` renvoie à la page du texte ; ici, ça renvoie à <https://aufhebung.fr/textes/la-guerre-sociale/misere-du-feminisme/>
+
+### Inclure des images
+
+Les images associés à un post doivent être dans le dossier :  
+`img/posts/{année}-{mois}-{jour}-{titre-de-l-article}/`  
+Exemple :`img/posts/2018-01-11-la-guerre-d-espagne-partie-1/header.jpg`.
 
 ## Texte
 
