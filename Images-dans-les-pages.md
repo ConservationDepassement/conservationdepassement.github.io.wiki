@@ -6,15 +6,6 @@ Lorsque les pages sont hébergés sur le serveur local de *jekyll* (`$ bundle ex
 
 (1) `textes/la-guerre-sociale/misere-du-feminisme.md` → (2) `_site/textes/la-guerre-sociale/misere-du-feminisme/index.html`
 
-Par conséquent, dans une configuration comme celle-ci :
-`$ ls textes/la-guerre-sociale/`
-```        
-textes/la-guerre-sociale/misere-du-feminisme.md
-textes/la-guerre-sociale/img1.jpg
-textes/la-guerre-sociale/img2.jpg
-[...]
-```
-
 `./img1.jpg` dans `_site/.../misere-du-feminisme/index.html` renvoie à `_site/.../misere-du-feminisme/img1.jpg` qui n'existe pas !  
 *Jekyll* ne trouve donc pas les images et la page est incomplète lorsqu'on va consulter le site localement.
 
