@@ -20,10 +20,10 @@ _1._ C'est avec ça que votre serviteur (qui écrit ses lignes) a appris *git* s
 ### Terminologie
 
 *Article*
-: 	Se dit d'une page publiée sous le dossier *_posts/*	
+: 	Se dit d'une page publiée sous le dossier `_posts/`	
 
 *Texte*
-: 	Se dit d'une page publiée sous le dossier *textes/*
+: 	Se dit d'une page publiée sous le dossier `textes/`
 
 *Post*
 : 	Se dit à la fois d'un article et d'un texte.
