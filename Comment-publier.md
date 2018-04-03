@@ -40,28 +40,28 @@ Lorsque les fichiers sont uploadés (`git push`) dans le répertoire GitHub, Git
 
 *2.* <https://jekyllrb.com/>
 
-## Génération des pages web
+# Génération des pages web
 
 Toutes les pages, à l'exception de celles du dossier *_posts/*, sont générés en **index.html** dans un sous-dossier éponyme.    
 Les pages du dossier **_posts/** sont générés dans des sous-dossiers à la racine du site.  
 
 La page d'accueil indexe automatiquement tous les fichiers du dossier *_posts/*.
 
-### Exemples 
+## Exemples 
 * `about.md` → `_site/about/index.html` (accessible via <https://aufhebung.fr/about/>).  
 * `_posts/2017-07-11-le-fetichisme-de-la-marchandise.md` → `_site/2017-07-11-le-fetichisme-de-la-marchandise/index.html` (accessible via <https://aufhebung.fr/2017-07-le-fetichisme-de-la-marchandise/>).
 
-## Faire sa propre page
+# Faire sa propre page
 
 **NOTE** : un des administrateurs principaux est un gros maniaque, mais ne vous inquiétez pas, c'est pour le bien de tous !
 
 **Direction [Formatage d'une page](./Formatage-d'une-page)** !
 
-### Annoncer une nouvelle publication en page d'accueil
+## Annoncer une nouvelle publication en page d'accueil
 
 Pour qu'un lien vers votre texte apparaisse en page d'accueil, il faut publier un post correspondant. Voir ["Post renvoyant à un texte" dans *Formatage d'une page*](./Formatage-d'une-page#post-renvoyant-à-un-texte).
 
-### Inclure des images
+## Inclure des images
 
 Les images associés à un article doivent être dans le dossier :  
 `img/posts/{année}-{mois}-{jour}-{titre-de-l-article}/`  
@@ -73,7 +73,7 @@ Exemple : `textes/la-guerre-sociale/godzilla.jpg`.
 
 Pour plus de détails, voir ["Problème des chemins d'accès aux images" dans *Générer les PDFs*](./Générer-les-PDFs#Problème-des-chemins-daccès-aux-images).
 
-## Avant de publier
+# Avant de publier
 
 * Faire un tour vers le [pense-bête](./Pense-bête-:-nouvelle-publication) !
 * Dans le doute, toujours copier aux moindres détails ce qui existe déjà.
