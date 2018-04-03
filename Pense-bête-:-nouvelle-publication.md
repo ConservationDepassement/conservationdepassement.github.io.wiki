@@ -9,13 +9,9 @@ Toujours mettre la référence bibliographique en bas du post :
 `{Prénom Nom}, *{Titre de l'Œuvre}* [(date d'origine)], {édition}, {date}.    
 Extraits du chap. X, "{Nom du Chapitre}", {pages citées}.`  
 Exemple : <http://aufhebung.fr/2018-02-l-entraide-parmi-les-sauvages/>
-* Les images dont se sert un texte doivent se trouver dans `./{titre-du-texte}/` par rapport à `{titre-du-texte}.md` car *jekyll* créé la page `{titre-du-texte}/index.html`
-    * exemple pour `textes/prénom-nom/ce-texte-là/`
-        * `$ ls textes/prénom-nom/` → `ce-texte-là.md  ce-texte-là/`
-        * `$ ls textes/prénom-nom/ce-texte-là/` → `img1.jpg  img2.jpg  ...`
-        * l'URL serait <http://aufhebung.fr/textes/prénom-nom/ce-texte-là/>
+* Les images dont se sert une page doivent se trouver dans `./{titre-de-la-page}/` par rapport à `{titre-de-la-page}.md`
+    * Les raisons à cela sont expliqués dans [*Images dans les pages*](./Images-dans-les-pages)
 * Personnaliser l'image associée à la page lorsqu'elle sera partagé (image OpenGraph `og:image`) sur les réseaux sociaux en utilisant la variable `image` ou (si le texte n'a pas d'image) `thumbnail` (qui est donc la même variable que pour l'image-vignette de page d'accueil)
     * La valeur de `thumbnail` et d'`image` doit être un chemin relatif depuis la racine du site (comme `/img/texte-cool/lol.jpg`)
-* Génération des PDFs/EPUBs : voir [*Générer les PDFs*](./Générer-les-PDFs)
 * Mangez du **fromage**
 
