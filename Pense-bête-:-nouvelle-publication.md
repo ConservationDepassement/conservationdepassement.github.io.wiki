@@ -1,7 +1,7 @@
 * À chaque publication d'un texte
-	* Publier un post y faisant référence.
+	* **Publier un post** y faisant référence.
 		* L'image miniature en page pour la page d'accueil (`thumbnail`) d'un post doit faire environ 200x258px
-	* Rajouter le lien *manuellement* dans `textes/index.html` (index de la bibliothèque)
+	* **Rajouter le lien _manuellement_ dans la bibliothèque** (`textes/index.html`)
 * La publication doit **suivre les conventions typographiques** : voir [section "Conventions typographiques"](./Conventions-typographiques).
     * Dans le cas d'un extrait, le post est formaté comme suit :   
 `title:    "{Nom de la Série ou du Chapitre} (partie X)"`    
