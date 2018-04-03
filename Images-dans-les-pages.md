@@ -1,6 +1,6 @@
 # Problème des chemins d'accès aux images
 
-*(exemple avec __textes/la-guerre-sociale/misere-du-feminisme.md__)*
+*(exemple avec __[textes/la-guerre-sociale/](https://github.com/ResponSySS/responsyss.github.io/tree/master/textes/la-guerre-sociale)__)*
 
 Lorsque les pages sont hébergés sur le serveur local de *jekyll* (`$ bundle exec jekyll serve`), **les liens vers les images restent les mêmes** que dans la page MD d'origine, **alors que le page (*MD* devenue *HTML*) est déplacé dans un sous-dossier** par rapport aux images.
 
