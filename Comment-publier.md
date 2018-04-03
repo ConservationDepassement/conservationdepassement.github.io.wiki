@@ -6,6 +6,8 @@ C'est donc tout naturellement que nous vous exhortons de n'utiliser que des syst
 
 **Ubuntu** est un très bon point de départ : <https://ubuntu-fr.org>.
 
+***Le premier acte de cohérence est l'abandon des logiciels propriétaires.***
+
 ### Outils nécessaires
 
 Le travail direct sur le site s'effectue par l'intermédiaire de **git** et de la plateforme **GitHub**. Il n'est pas nécessaire de connaître *git* en profondeur, il faut simplement en connaître les bases.
