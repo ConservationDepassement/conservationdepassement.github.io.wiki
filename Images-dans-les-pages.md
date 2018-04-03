@@ -14,9 +14,9 @@ Par conséquent, `./img1.jpg` dans `_site/.../misere-du-feminisme/index.html` re
 
 ## Solution
 
-### Liens absolus ?
+### Liens absolus pour les images ?
 
-On ne peut pas utiliser des liens absolus car sinon ils deviendraient illisibles pour *pandoc* ; voir [*Générer les PDFs*](./Générer-les-PDFs).
+On ne peut pas utiliser de liens absolus pour les images car ils sont illisibles pour *pandoc* ; voir [*Générer les PDFs*](./Générer-les-PDFs).
 
 ### `ln -s`
 
