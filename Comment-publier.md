@@ -19,11 +19,14 @@ _1._ C'est avec ça que votre serviteur (qui écrit ses lignes) a appris *git* s
 
 ### Terminologie
 
-*Post*
-: 	Se dit d'un article publié sous le dossier *_posts/*	
+*Article*
+: 	Se dit d'une page publiée sous le dossier *_posts/*	
 
 *Texte*
 : 	Se dit d'une page publiée sous le dossier *textes/*
+
+*Post*
+: 	Se dit à la fois d'un article et d'un texte.
 
 # Comment fonctionne le site
 
