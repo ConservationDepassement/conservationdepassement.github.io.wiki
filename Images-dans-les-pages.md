@@ -20,10 +20,16 @@ On ne peut pas utiliser des liens absolus car sinon ils deviendraient illisibles
 
 ### `ln -s`
 
+Il faut donc :
+* créer un sous-dossier éponyme à la page, comme *jekyll* le fait
+* mettre les images de la page dans ce dossier
+* créer des liens entre les images du dossier et 
+
 __Solution: faire des liens symboliques entre les fichiers du sous-dossier et le présent dossier__ : 
 ```bash
 $ cd textes/la-guerre-sociale/
-$ mv *jpg misere-du-feminisme/ 		# mettre les images dans le sous-dossier éponyme
+$ mkdir misere-du-feminisme 		# créer le sous-dossier éponyme
+$ mv *jpg misere-du-feminisme/ 		# mettre les images dans le sous-dossier
 $ ln -s misere-du-feminisme/* . 	# faire des liens dans le présent dossier
 ```
 
