@@ -55,9 +55,9 @@ La page d'accueil indexe automatiquement tous les fichiers du dossier *_posts/*.
 
 **NOTE** : un des administrateurs principaux est un gros maniaque, mais ne vous inquiétez pas, c'est pour le bien de tous !
 
-**Direction [Formatage d'une page](./Formatage-d'une-page)**.
+**Direction [Formatage d'une page](./Formatage-d'une-page)** !
 
-### Annoncer la publication d'un texte dans un article
+### Annoncer la publication d'un texte
 
 Pour qu'un lien vers votre texte apparaisse en page d'accueil, il faut donc publier un post correspondant. Voir ["Post renvoyant à un texte" dans *Formatage d'une page*](./Formatage-d'une-page#Post-renvoyant-à-un-texte).
 
