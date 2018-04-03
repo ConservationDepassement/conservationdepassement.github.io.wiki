@@ -6,7 +6,7 @@ C'est donc tout naturellement que nous vous exhortons de n'utiliser que des syst
 
 **Ubuntu** est un très bon point de départ : <https://ubuntu-fr.org>.
 
-<p align="center" style="font-size: 150%;">
+<p align="center" style="font-size: 2em;">
 Le premier acte de cohérence est l'abandon des logiciels propriétaires.<br/>
 À bas Windows !<br/> 
 À bas MacOS !<br/> 
