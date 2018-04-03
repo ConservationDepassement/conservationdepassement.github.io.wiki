@@ -59,7 +59,7 @@ La page d'accueil indexe automatiquement tous les fichiers du dossier *_posts/*.
 
 ### Annoncer une nouvelle publication en page d'accueil
 
-Pour qu'un lien vers votre texte apparaisse en page d'accueil, il faut publier un post correspondant. Voir ["Post renvoyant à un texte" dans *Formatage d'une page*](./Formatage-d'une-page#Post-renvoyant-à-un-texte).
+Pour qu'un lien vers votre texte apparaisse en page d'accueil, il faut publier un post correspondant. Voir ["Post renvoyant à un texte" dans *Formatage d'une page*](./Formatage-d'une-page#post-renvoyant-à-un-texte).
 
 ### Inclure des images
 
