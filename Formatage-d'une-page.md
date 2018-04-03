@@ -65,6 +65,3 @@ Voir par exemple **[textes/internationale-situationniste/de-la-misère-en-milieu
 	* `nav: textes`
 * Il faut **mettre à jour manuellement l'index de la bibliothèque** (`textes/index.html`) pour que votre texte apparaisse sur la page <https://aufhebung.fr/textes/> (n'hésitez pas à demander aux admins si vous avez peur de faire une bétise).
 
-## Avant de publier
-
-Faire un tour vers le [pense-bête](./Pense-bête-:-nouvelle-publication) !
