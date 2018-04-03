@@ -41,15 +41,18 @@ Extraits du chap. X, "{Nom du Chapitre}", {pages citées}.`
 
 Voir par exemple **[_posts/2017-12-03-misere-du-feminisme.md](https://raw.githubusercontent.com/ResponSySS/responsyss.github.io/master/_posts/2017-12-03-misere-du-feminisme.md)**.
 
-* L'article doit être de type `book` :  
-`content_type: book`
-* `internal_custom_url` renvoie à la page du texte ; ici, ça renvoie à <https://aufhebung.fr/textes/la-guerre-sociale/misere-du-feminisme/>
+* Variables obligatoires :
+	* `title`, `subtitle`
+	* `content_type: book`
+	* `internal_custom_url: {lien-vers-la-page-du-texte}` (dans l'exemple, ça renvoie vers <https://aufhebung.fr/textes/la-guerre-sociale/misere-du-feminisme/>)
 
 ### Inclure des images
 
 Les images associés à un post doivent être dans le dossier :  
 `img/posts/{année}-{mois}-{jour}-{titre-de-l-article}/`  
 Exemple :`img/posts/2018-01-11-la-guerre-d-espagne-partie-1/header.jpg`.
+
+Voir également ["Problème des chemins d'accès aux images"](./Générer-les-PDFs#Problème-des-chemins-daccès-aux-images).
 
 ## Texte
 
