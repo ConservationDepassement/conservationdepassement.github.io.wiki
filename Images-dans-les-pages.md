@@ -30,7 +30,7 @@ Par conséquent, `./img1.jpg` dans la page `_site/.../misere-du-feminisme/index.
 
 On ne peut pas utiliser de liens absolus pour les images car ils sont illisibles pour *pandoc* ; voir [*Générer les PDFs*](./Générer-les-PDFs).
 
-### `ln -s`
+### Invoquer `ln -s`
 
 Il faut donc :
 1. créer un sous-dossier éponyme à la page, comme *jekyll* le fait
