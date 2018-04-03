@@ -50,7 +50,7 @@ Voir par exemple **[_posts/2017-12-03-misere-du-feminisme.md](https://raw.github
 * Variables obligatoires :
 	* `title`, `subtitle`
 	* `content_type: book`
-	* `thumbnail: {lien-vers-l-image-vignette}`
+	* `thumbnail: {lien-vers-l-image-vignette}` (toujours dans le dossier `img/posts/{année}-{mois}-{jour}-{titre-de-l-article}/` correspondant)
 	* `internal_custom_url: {lien-vers-la-page-du-texte}` (dans l'exemple, ça renvoie vers <https://aufhebung.fr/textes/la-guerre-sociale/misere-du-feminisme/>)
 
 ## Texte
@@ -58,7 +58,7 @@ Voir par exemple **[_posts/2017-12-03-misere-du-feminisme.md](https://raw.github
 Voir par exemple **[textes/internationale-situationniste/de-la-misère-en-milieu-étudiant.md](https://raw.githubusercontent.com/ResponSySS/responsyss.github.io/master/textes/internationale-situationniste/de-la-misère-en-milieu-étudiant.md)**.
 
 * Doit être nommé selon le format suivant :  
-`textes/{groupe-ou-auteur}/{titre-de-l-article}.md`  
+`textes/{groupe-ou-auteur}/{titre-du-texte}.md`  
 * Variables obligatoires :
 	* `title`, `author`, `year`
 	* `layout: post`
