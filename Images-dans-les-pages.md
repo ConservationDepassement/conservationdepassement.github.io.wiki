@@ -28,6 +28,6 @@ Il faut donc :
 ```bash
 $ cd textes/la-guerre-sociale/
 $ mkdir misere-du-feminisme 		# créer le sous-dossier éponyme
-$ mv *jpg misere-du-feminisme/ 		# mettre les images dans le sous-dossier
+$ mv *jpg misere-du-feminisme/ 		# mettre les images de la page dans le sous-dossier
 $ ln -s misere-du-feminisme/* . 	# faire des liens dans le présent dossier
 ```
