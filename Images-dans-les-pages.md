@@ -27,10 +27,10 @@ Il faut donc :
 
 __Solution: faire des liens symboliques entre les fichiers du sous-dossier et le présent dossier__ : 
 ```bash
-cd textes/la-guerre-sociale/
-mkdir misere-du-feminisme 		# créer le sous-dossier éponyme
-mv *jpg misere-du-feminisme/ 		# mettre les images dans le sous-dossier
-ln -s misere-du-feminisme/* . 	# faire des liens dans le présent dossier
+$ cd textes/la-guerre-sociale/ ;
+$ mkdir misere-du-feminisme 		# créer le sous-dossier éponyme
+$ mv *jpg misere-du-feminisme/ 		# mettre les images dans le sous-dossier
+$ ln -s misere-du-feminisme/* . 	# faire des liens dans le présent dossier
 ```
 
 TODO: 	- pourquoi les liens doivent rester absolus
