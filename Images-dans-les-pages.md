@@ -22,7 +22,7 @@ img2.jpg
 ```
 
 Par conséquent, `./img1.jpg` dans la page `_site/.../misere-du-feminisme/index.html` renvoie à `_site/.../misere-du-feminisme/img1.jpg`... qui n'existe pas !  
-*Jekyll* ne trouve donc pas les images et la page est incomplète lorsqu'on va consulter le site localement.
+*Jekyll* ne trouve donc pas les images et la page est incomplète lorsqu'on va consulter le site hébergé localement.
 
 ## Solution
 
