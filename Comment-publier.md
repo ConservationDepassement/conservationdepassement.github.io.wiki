@@ -6,11 +6,11 @@ C'est donc tout naturellement que nous vous exhortons de n'utiliser que des syst
 
 **Ubuntu** est un très bon point de départ : <https://ubuntu-fr.org>.
 
-<p align="center">
-<em><em>Le premier acte de cohérence est l'abandon des logiciels propriétaires.<br/>
+<p align="center" style="text-style: bold italic">
+Le premier acte de cohérence est l'abandon des logiciels propriétaires.<br/>
 À bas Windows ! <br/> 
 À bas MacOS ! <br/> 
-Vive la communauté humaine open-source !</em></em>
+Vive la communauté humaine open-source !
 </p>
 
 ### Outils nécessaires
