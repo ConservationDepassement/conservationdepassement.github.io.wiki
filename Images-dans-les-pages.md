@@ -6,7 +6,7 @@ Lorsque le site est construit dans **_site/** (`$ bundle exec jekyll build`), *j
 Cependant, lorsque le site est hébergé sur le serveur local (`$ bundle exec jekyll serve`), **les liens vers les images restent les mêmes dans la page *MD* et dans la page *HTML* alors que la page *HTML* est déplacé dans un sous-dossier** par rapport aux images.
 
 `textes/la-guerre-sociale/misere-du-feminisme.md`  
-↓  
+devient :  
 `_site/textes/la-guerre-sociale/misere-du-feminisme/index.html`
 
 Par conséquent, `./img1.jpg` dans `_site/.../misere-du-feminisme/index.html` renvoie à `_site/.../misere-du-feminisme/img1.jpg` qui n'existe pas !  
