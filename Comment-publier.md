@@ -72,7 +72,7 @@ Les images associés à un article doivent être dans le dossier :
 `textes/{groupe-ou-auteur}/`  
 Exemple : `textes/la-guerre-sociale/godzilla.jpg` pour le texte `textes/la-guerre-sociale/le-retour-d-un-iguanodon.md`.
 
-Pour plus de détails, voir ["Problème des chemins d'accès aux images" dans *Générer les PDFs*](./Générer-les-PDFs#Problème-des-chemins-daccès-aux-images).
+Pour plus de détails, voir ["Problème des chemins d'accès aux images" dans *Images dans les pages*](./Images-dans-les-pages#Problème-des-chemins-daccès-aux-images).
 
 # Avant de publier
 
