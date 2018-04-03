@@ -28,7 +28,7 @@ Voir par exemple **[_posts/2017-10-09-l-heure-la-plus-sombre-87.md](https://raw.
 
 * Variables obligatoires :
 	* `title`, `subtitle`, `author`, `content_type`
-	* `thumbnail: {lien-vers-l-image-vignette}`
+	* `thumbnail: {lien-vers-l-image-vignette}` (toujours dans le dossier `img/posts/{année}-{mois}-{jour}-{titre-de-l-article}/` correspondant)
 	* `layout: post`
 	* `nav: blog`
 
