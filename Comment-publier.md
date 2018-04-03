@@ -8,8 +8,8 @@ C'est donc tout naturellement que nous vous exhortons de n'utiliser que des syst
 
 <p align="center" style="font-weight:200%;font-size:120%;">
 Le premier acte de cohérence est l'abandon des logiciels propriétaires.<br/>
-À bas Windows ! <br/> 
-À bas MacOS ! <br/> 
+À bas Windows !<br/> 
+À bas MacOS !<br/> 
 Vive la communauté humaine open-source !
 </p>
 
