@@ -5,11 +5,11 @@
 Lorsque le site est construit dans **_site/** (`$ bundle exec jekyll build`), *jekyll* convertit tous les liens en liens absolus. Aucun soucis à se faire à priori.  
 Cependant, lorsque le site est hébergé sur le serveur local (`$ bundle exec jekyll serve`), **les liens vers les images restent les mêmes dans la page *MD* et dans la page *HTML* alors que la page *HTML* est déplacé dans un sous-dossier** par rapport aux images.
 
-<div style="text-align: center;" markdown="1">
+<p align="center">
 `textes/la-guerre-sociale/misere-du-feminisme.md`  
 devient  
 `_site/textes/la-guerre-sociale/misere-du-feminisme/index.html`
-</div>
+</p>
 
 Par conséquent, `./img1.jpg` dans `_site/.../misere-du-feminisme/index.html` renvoie à `_site/.../misere-du-feminisme/img1.jpg` qui n'existe pas !  
 *Jekyll* ne trouve donc pas les images et la page est incomplète lorsqu'on va consulter le site localement.
