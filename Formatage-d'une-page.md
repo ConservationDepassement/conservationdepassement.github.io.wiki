@@ -18,13 +18,19 @@ Chaque page comporte un header qui instruit *jekyll* afin de générer la page s
 
 ## Article
 
+* Doit être nommé selon le format suivant :  
+`_posts/{année}-{mois}-{jour}-{titre-de-l-article}.md`  
+Exemple :`_posts/2017-09-17-livre-audio-la-guerre-civile-en-france-chapitre-1.md`.
+
 ### Article classique
 
 Voir par exemple **[_posts/2017-10-09-l-heure-la-plus-sombre-87.md](https://raw.githubusercontent.com/ResponSySS/responsyss.github.io/master/_posts/2017-10-09-l-heure-la-plus-sombre-87.md)**.
 
-* Doit être nommé selon le format suivant :  
-`_posts/{année}-{mois}-{jour}-{titre-de-l-article}.md`  
-Exemple :`_posts/2017-09-17-livre-audio-la-guerre-civile-en-france-chapitre-1.md`.
+* Variables obligatoires :
+	* `title`, `subtitle`, `author`, `content_type`
+	* `thumbnail: {lien-vers-l-image-vignette}`
+	* `layout: post`
+	* `nav: blog`
 
 #### Extraits d'une œuvre
 
@@ -47,14 +53,6 @@ Voir par exemple **[_posts/2017-12-03-misere-du-feminisme.md](https://raw.github
 	* `thumbnail: {lien-vers-l-image-vignette}`
 	* `internal_custom_url: {lien-vers-la-page-du-texte}` (dans l'exemple, ça renvoie vers <https://aufhebung.fr/textes/la-guerre-sociale/misere-du-feminisme/>)
 
-### Inclure des images
-
-Les images associés à un post doivent être dans le dossier :  
-`img/posts/{année}-{mois}-{jour}-{titre-de-l-article}/`  
-Exemple :`img/posts/2018-01-11-la-guerre-d-espagne-partie-1/header.jpg`.
-
-Voir également ["Problème des chemins d'accès aux images"](./Générer-les-PDFs#Problème-des-chemins-daccès-aux-images).
-
 ## Texte
 
 Voir par exemple **[textes/internationale-situationniste/de-la-misère-en-milieu-étudiant.md](https://raw.githubusercontent.com/ResponSySS/responsyss.github.io/master/textes/internationale-situationniste/de-la-misère-en-milieu-étudiant.md)**.
@@ -65,7 +63,7 @@ Voir par exemple **[textes/internationale-situationniste/de-la-misère-en-milieu
 	* `title`, `author`, `year`
 	* `layout: post`
 	* `nav: textes`
-* Il faut mettre à jour manuellement l'index de la bibliothèque (`textes/index.html`) pour que votre texte apparaisse sur la page <https://aufhebung.fr/textes/>.
+* Il faut **mettre à jour manuellement l'index de la bibliothèque** (`textes/index.html`) pour que votre texte apparaisse sur la page <https://aufhebung.fr/textes/> (n'hésitez pas à demander aux admins si vous avez peur de faire une bétise).
 
 ## Avant de publier
 

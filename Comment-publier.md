@@ -55,24 +55,21 @@ La page d'accueil indexe automatiquement tous les fichiers du dossier *_posts/*.
 
 **NOTE** : un des administrateurs principaux est un gros maniaque, mais ne vous inquiétez pas, c'est pour le bien de tous !
 
-### Publier un article
-
-Pour publier un article, il suffit donc de mettre votre fichier Markdown dans le dossier *_posts/*.
-
 Voir : [Formatage d'un article](./Formatage-d'un-article).
-
-### Publier un texte
-
-Pour publier un texte, il suffit de mettre votre fichier Markdown dans le dossier *textes/*, nommé selon le format suivant : `textes/{prénom-nom}/{titre-de-l-article}.md`.  
-Exemple : `textes/guy-debord/notes-sur-la-question-des-immigrés.md`.  
-
-**NOTE** : il faut mettre à jour manuellement l'index de la bibliothèque (`textes/index.html`) pour que votre texte apparaisse sur la page <https://aufhebung.fr/textes/>.
 
 ### Annoncer la publication d'un texte dans un article
 
 Pour qu'un lien vers votre texte apparaisse en page d'accueil, il faut donc publier un post correspondant.
 
-### Chemins d'accès aux images
+### Inclure des images
 
-Voir ["Problème des chemins d'accès aux images" dans *Générer les PDFs*](./Générer-les-PDFs#Problème-des-chemins-daccès-aux-images).
+Les images associés à un article doivent être dans le dossier :  
+`img/posts/{année}-{mois}-{jour}-{titre-de-l-article}/`  
+Exemple : `img/posts/2018-01-11-la-guerre-d-espagne-partie-1/header.jpg`.
+
+Les images associés à un article doivent être dans le dossier :  
+`textes/{groupe-ou-auteur}/`  
+Exemple : `textes/la-guerre-sociale/godzilla.jpg`.
+
+Pour plus de détails, voir ["Problème des chemins d'accès aux images" dans *Générer les PDFs*](./Générer-les-PDFs#Problème-des-chemins-daccès-aux-images).
 
