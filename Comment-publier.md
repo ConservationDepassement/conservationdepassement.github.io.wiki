@@ -66,7 +66,7 @@ Pour qu'un lien vers votre texte apparaisse en page d'accueil, il faut publier u
 
 Les images associés à un article doivent être dans le dossier :  
 `img/posts/{année}-{mois}-{jour}-{titre-de-l-article}/`  
-Exemple : `img/posts/2018-01-11-la-guerre-d-espagne-partie-1/header.jpg`.
+Exemple : `img/posts/2018-01-11-la-guerre-d-espagne-partie-1/header.jpg` pour l'article `_posts/2018-01-11-la-guerre-d-espagne-partie-1.md`.
 
 Les images associés à un article doivent être dans le dossier :  
 `textes/{groupe-ou-auteur}/`  
