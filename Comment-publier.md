@@ -34,7 +34,7 @@ Notre site utilise **jekyll**<sup> 2</sup>, un programme permettant de générer
 Le site est construit par *jekyll* dans le dossier **_site/**, qui contient donc effectivement tout ce que l'on voit lorsqu'on se rend à l'adresse <https://aufhebung.fr>.  
 Pour ce faire, *jekyll* utilise notamment les templates du dossier **_layouts/** et les bouts de page du dossier **_includes/**.
 
-Lorsque les fichiers sont uploadés (`$ git push`) dans le répertoire GitHub, GitHub se charge de lancer *jekyll* pour générer le site ; il n'y a donc pas besoin d'installer *jekyll* pour créé sa propre page (et tant mieux).
+Lorsque les fichiers sont uploadés (commande `$ git push`) dans le répertoire GitHub, GitHub se charge de lancer *jekyll* sur ses serveurs pour générer le site ; il n'y a donc pas besoin d'installer *jekyll* pour créé sa propre page (et tant mieux).
 
 ---
 
