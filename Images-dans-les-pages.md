@@ -4,7 +4,9 @@
 
 Lorsque les pages sont hébergés sur le serveur local de *jekyll* (`$ bundle exec jekyll serve`), **les liens vers les images restent les mêmes dans la page *MD* et dans la page *HTML* alors que la page *HTML* est déplacé dans un sous-dossier** par rapport aux images.
 
-(1) `textes/la-guerre-sociale/misere-du-feminisme.md` → (2) `_site/textes/la-guerre-sociale/misere-du-feminisme/index.html`
+(1) `textes/la-guerre-sociale/misere-du-feminisme.md`  
+devient  
+(2) `_site/textes/la-guerre-sociale/misere-du-feminisme/index.html`
 
 `./img1.jpg` dans `_site/.../misere-du-feminisme/index.html` renvoie à `_site/.../misere-du-feminisme/img1.jpg` qui n'existe pas !  
 *Jekyll* ne trouve donc pas les images et la page est incomplète lorsqu'on va consulter le site localement.
