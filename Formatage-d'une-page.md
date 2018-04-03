@@ -16,7 +16,7 @@ Chaque page comporte un header qui instruit *jekyll* afin de générer la page s
 * `image` : lien vers l'**image d'en-tête** de l'article
 * `internal_custom_url` : **lien de redirection** vers une autre page ; le post renvoie alors à cette page lorsqu'on clique dessus en page d'accueil
 
-## Article/post
+## Article
 
 ### Article classique
 
