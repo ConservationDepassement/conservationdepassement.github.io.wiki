@@ -44,6 +44,7 @@ Voir par exemple **[_posts/2017-12-03-misere-du-feminisme.md](https://raw.github
 * Variables obligatoires :
 	* `title`, `subtitle`
 	* `content_type: book`
+	* `thumbnail: {lien-vers-l-image-vignette}`
 	* `internal_custom_url: {lien-vers-la-page-du-texte}` (dans l'exemple, ça renvoie vers <https://aufhebung.fr/textes/la-guerre-sociale/misere-du-feminisme/>)
 
 ### Inclure des images
