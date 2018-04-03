@@ -59,7 +59,7 @@ Voir : [Formatage d'un article](./Formatage-d'un-article).
 
 ### Annoncer la publication d'un texte dans un article
 
-Pour qu'un lien vers votre texte apparaisse en page d'accueil, il faut donc publier un post correspondant.
+Pour qu'un lien vers votre texte apparaisse en page d'accueil, il faut donc publier un post correspondant. Voir ["Post renvoyant à un texte" dans *Formatage d'une page*](./Formatage-d'une-page#Post-renvoyant-à-un-texte).
 
 ### Inclure des images
 
