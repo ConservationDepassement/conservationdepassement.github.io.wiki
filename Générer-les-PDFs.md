@@ -12,56 +12,7 @@ Voir `$ make help`.
 
 Peut être générée si `toc: true` et `lang: fr` sont précisés dans le header YAML.
 
-# Problème des chemins d'accès aux images
-
-*(exemple avec __textes/la-guerre-sociale/misere-du-feminisme.md__)*
-
-Lorsque les pages sont hébergés sur le serveur local de *jekyll* (`$ bundle exec jekyll serve`), **les liens vers les images restent les mêmes** que dans la page MD d'origine, **alors que le page (*MD* devenue *HTML*) est déplacé dans un sous-dossier** par rapport aux images.
-
-(1) `textes/la-guerre-sociale/misere-du-feminisme.md` → (2) `_site/textes/la-guerre-sociale/misere-du-feminisme/index.html`
-
-Par conséquent, dans une configuration comme celle-ci :
-`$ ls textes/la-guerre-sociale/`
-```        
-textes/la-guerre-sociale/misere-du-feminisme.md
-textes/la-guerre-sociale/img1.jpg
-textes/la-guerre-sociale/img2.jpg
-[...]
-```
-
-Dans `_site/.../misere-du-feminisme/index.html` :
-* `./img1.jpg` renvoie à `_site/.../misere-du-feminisme/img1.jpg`
-
-tandis que dans `misere-du-feminisme.md` :
-* `./img1.jpg` renvoie à `textes/la-guerre-sociale/img1.jpg`
-
-Les tags `<img>` des fichiers HTML sont relatifs au répertoire de *index.html* :  
- ```
-textes/la-guerre-sociale/misere-du-feminisme/index.html
-textes/la-guerre-sociale/misere-du-feminisme/img1.jpg
-textes/la-guerre-sociale/misere-du-feminisme/img2.jpg
-[...]
-```
-
-En revanche, les balises images MD sont relatifs au répertoire du fichier MD :  
-```        
-textes/la-guerre-sociale/misere-du-feminisme.md
-textes/la-guerre-sociale/img1.jpg
-textes/la-guerre-sociale/img2.jpg
-[...]
-```
-
-Par conséquent, dans `misere-du-feminisme/index.html` :
-* `./img1.jpg` renvoie à `/textes/la-guerre-sociale/misere-du-feminisme/img1.jpg`
-
-
-Lorsqu'on génère un PDF, *pandoc* cherche les images dans `/textes/la-guerre-sociale/` ; tandis que, lorsqu'on génère une page web, *jekyll* cherche les images dans `/textes/la-guerre-sociale/misere-du-feminisme/` ; puisque le dossier `misere-du-feminisme/` est créé par *jekyll* dans `_site/` mais n'existe pas en dehors, *pandoc* ne trouve pas les images et échoue à créer un PDF complet.
-
-__Solution: faire des liens symboliques entre './misere\_du\_feminisme/\*jpg' et './\*jpg'__ : 
-```
-$ cd textes/la-guerre-sociale/
-$ ln -s misere-du-feminisme/* .
-```
+# À savoir
 
 ## De l'utilisation des chemins absolus
 
