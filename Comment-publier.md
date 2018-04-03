@@ -70,7 +70,7 @@ Exemple : `img/posts/2018-01-11-la-guerre-d-espagne-partie-1/header.jpg` pour l'
 
 Les images associés à un article doivent être dans le dossier :  
 `textes/{groupe-ou-auteur}/`  
-Exemple : `textes/la-guerre-sociale/godzilla.jpg`.
+Exemple : `textes/la-guerre-sociale/godzilla.jpg` pour le texte `textes/la-guerre-sociale/le-retour-d-un-iguanodon.md`.
 
 Pour plus de détails, voir ["Problème des chemins d'accès aux images" dans *Générer les PDFs*](./Générer-les-PDFs#Problème-des-chemins-daccès-aux-images).
 
