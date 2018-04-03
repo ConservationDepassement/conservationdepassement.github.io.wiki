@@ -41,7 +41,7 @@ Extraits du chap. X, "{Nom du Chapitre}", {pages citées}.`
 
 ## Texte
 
-Voir par exemple **[textes/internationale-situationniste/de-la-misère-en-milieu-étudiant.md](https://raw.githubusercontent.com/ResponSySS/responsyss.github.io/master/_posts/2017-12-03-misere-du-feminisme.md)**.
+Voir par exemple **[textes/internationale-situationniste/de-la-misère-en-milieu-étudiant.md](https://raw.githubusercontent.com/ResponSySS/responsyss.github.io/master/textes/internationale-situationniste/de-la-misère-en-milieu-étudiant.md)**.
 
 
 
