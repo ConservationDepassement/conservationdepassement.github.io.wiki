@@ -53,11 +53,8 @@ Voir par exemple **[textes/internationale-situationniste/de-la-misère-en-milieu
 
 * Doit être nommé selon le format suivant :  
 `textes/{prénom}-{nom}/{titre-de-l-article}.md`  
-Exemple :`textes/internationale-situationniste/de-la-misère-en-milieu-étudiant.md`.
 * Variables obligatoires :
-	* `title`
-	* `author`
-	* `year`
+	* `title`, `author`, `year`
 	* `layout: post`
 	* `nav: textes`
 
