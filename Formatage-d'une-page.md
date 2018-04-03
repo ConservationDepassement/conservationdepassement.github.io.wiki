@@ -5,8 +5,8 @@ La meilleure technique pour ne rien oublier est de partir de la copie d'un fichi
 Chaque page comporte un header qui instruit *jekyll* afin de générer la page selon les bons paramètres.
 
 * `subtitle` : **sous-titre** du post et **description de page d'accueil**
-* `layout` : définit le type de page web ; **toujours `post` pour les articles**
-* `nav` : définit le look de la **bar de navigation** ; **toujours `blog` pour les articles**
+* `layout` : définit le type de page web ; **toujours `post` pour les articles et les textes**
+* `nav` : définit le look de la **bar de navigation** ; **toujours `blog` pour les articles, toujours `textes` pour les textes**
 * `content_type` : **type** de post :
 	* `book` : texte de la bibliothèque
 	* `event` : annonce d'une conférence, d'une rencontre, etc...
