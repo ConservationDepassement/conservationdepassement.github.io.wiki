@@ -68,11 +68,11 @@ Les images associés à un article doivent être dans le dossier :
 `img/posts/{année}-{mois}-{jour}-{titre-de-l-article}/`  
 Exemple : `img/posts/2018-01-11-la-guerre-d-espagne-partie-1/header.jpg` pour l'article `_posts/2018-01-11-la-guerre-d-espagne-partie-1.md`.
 
-Les images associés à un article doivent être dans le dossier :  
+Les images associés à un texte doivent être dans le dossier :  
 `textes/{groupe-ou-auteur}/`  
 Exemple : `textes/la-guerre-sociale/godzilla.jpg` pour le texte `textes/la-guerre-sociale/le-retour-d-un-iguanodon.md`.
 
-Pour plus de détails, voir ["Problème des chemins d'accès aux images" dans *Images dans les pages*](./Images-dans-les-pages#Problème-des-chemins-daccès-aux-images).
+L'hébergement local avec *jekyll* créé cependant quelques problèmes. Pour plus de détails, voir ["Problème des chemins d'accès aux images" dans *Images dans les pages*](./Images-dans-les-pages#Problème-des-chemins-daccès-aux-images).
 
 # Avant de publier
 
