@@ -73,3 +73,7 @@ Exemple : `textes/la-guerre-sociale/godzilla.jpg`.
 
 Pour plus de détails, voir ["Problème des chemins d'accès aux images" dans *Générer les PDFs*](./Générer-les-PDFs#Problème-des-chemins-daccès-aux-images).
 
+## Avant de publier
+
+* Faire un tour vers le [pense-bête](./Pense-bête-:-nouvelle-publication) !
+* Dans le doute, toujours copier aux moindres détails ce qui existe déjà.
