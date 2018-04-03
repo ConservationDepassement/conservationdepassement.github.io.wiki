@@ -4,19 +4,19 @@ La meilleure technique pour ne rien oublier est de partir de la copie d'un fichi
 
 Chaque page comporte un header qui instruit *jekyll* afin de générer la page selon les bons paramètres.
 
-* `subtitle` : **sous-titre** du post et **description de page d'accueil**
+* `subtitle` : **sous-titre** de la page et **description de page d'accueil**
 * `layout` : définit le type de page web ; **toujours `post` pour les articles et les textes**
 * `nav` : définit la position dans la **bar de navigation** ; **toujours `blog` pour les articles, toujours `textes` pour les textes**
-* `content_type` : **type** de post :
+* `content_type` : **type** d'article :
 	* `book` : texte de la bibliothèque
 	* `event` : annonce d'une conférence, d'une rencontre, etc...
 	* `video` : publication d'une vidéo
 	* `article` : article classique
 * `thumbnail` : lien vers l'**image-vignette qui s'affiche en page d'accueil** ; doit faire (idéalement) environ 200×258px
-* `image` : lien vers l'**image d'en-tête** du post
+* `image` : lien vers l'**image d'en-tête** de l'article
 * `internal_custom_url` : **lien de redirection** vers une autre page ; le post renvoie alors à cette page lorsqu'on clique dessus en page d'accueil
 
-## Article
+## Article/post
 
 ### Article classique
 
