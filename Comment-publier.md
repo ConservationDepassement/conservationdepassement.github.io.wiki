@@ -89,14 +89,16 @@ L'hébergement local avec *jekyll* créé cependant quelques problèmes. Pour pl
 # Sur GitHub/*git*
 
 Pour nous soumettre votre travail, il faut :
-1) Créer un *fork* du respository du site (<https://github.com/ResponSySS/responsyss.github.io>) via l'interface GitHub
+1) Créer un fork du respository du site (<https://github.com/ResponSySS/responsyss.github.io>) via l'interface GitHub
 2) Cloner le repository de votre fork sur votre ordinateur local : `git clone https://github.com/ResponSySS/responsyss.github.io`
 3) Renseigner les adresses du repository source (`upstream`) et de votre fork (`origin`) :
 	* `git remote add upstream https://github.com/ResponSySS/responsyss.github.io`
 	* `git remote add origin   https://github.com/MON_GITHUB/responsyss.github.io`
 4) Ajouter et faire un commit de vos changements : `git add *` et `git commit -m "{Description de votre travai}"`
 5) Uploader le changement sur votre repository : `git push origin master`
-6) Créer une pull request via GitHub : aller sur la page de votre repository (<https://github.com/ResponSySS/responsyss.github.io>) et appuyer sur "New pull request"
+6) Nous soumettre vos changements en créant une pull request via GitHub
+	1) Aller sur la page de votre repository (<https://github.com/ResponSySS/responsyss.github.io>)
+	2) Appuyer sur "New pull request"
 
 À l'avenir vous aurez simplement à :
 1) Mettre à jour votre repository pour qu'il inclue les dernières modifications faites : `git fetch upstream`
