@@ -86,9 +86,12 @@ L'hébergement local avec *jekyll* créé cependant quelques problèmes. Pour pl
 * Faire un tour vers le [pense-bête](./Pense-bête-:-nouvelle-publication) !
 * Dans le doute, toujours copier jusque dans les moindres détails ce qui existe déjà.
 
-# Sur GitHub/*git*
+# Utiliser GitHub/*git*
 
-Pour nous soumettre votre travail, il faut :
+Voici comment nous soummettre votre travail via GitHub et *git*.
+
+## La première fois 
+
 1) Créer un fork du respository du site (<https://github.com/ResponSySS/responsyss.github.io>) via l'interface GitHub
 2) Cloner le repository de votre fork sur votre ordinateur local : `git clone https://github.com/ResponSySS/responsyss.github.io`
 3) Renseigner les adresses du repository source (`upstream`) et de votre fork (`origin`) :
@@ -100,9 +103,12 @@ Pour nous soumettre votre travail, il faut :
 	1) Aller sur la page de votre repository (<https://github.com/ResponSySS/responsyss.github.io>)
 	2) Appuyer sur "New pull request"
 
-À l'avenir vous aurez simplement à :
-1) Mettre à jour votre repository pour qu'il inclue les dernières modifications faites : `git fetch upstream`
+## Les fois d'après
+
+1) Mettre à jour votre repository pour qu'il inclut les dernières modifications faites : `git fetch upstream`
 2) Fusionner ces changements avec les vôtres : `git merge upstream/master`
+
+## Aide GitHub
 
 N'hésitez pas à parcourir l'aide de GitHub, qui est bien faite.  
 Quelques pages utiles :
