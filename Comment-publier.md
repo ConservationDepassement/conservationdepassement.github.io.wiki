@@ -107,6 +107,8 @@ Voici comment nous soummettre votre travail via GitHub et *git*.
 
 ## Les fois d'après
 
+<!--- TODO: plutôt 'git pull -rebase' que fetch upstream non? --->
+
 1) Mettre à jour votre repository pour qu'il inclut les dernières modifications faites : `git fetch upstream`
 2) Fusionner ces changements avec les vôtres : `git merge upstream/master`
 
