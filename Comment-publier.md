@@ -4,7 +4,9 @@
 Nous affirmons ici-même et sans détour que **l'universalisme numérique du logiciel libre constitue le premier grand acte de communisation à l'échelle mondiale**.  
 C'est donc tout naturellement que nous vous exhortons de n'utiliser que des systèmes d'exploitation et des logiciels libres. Ni MacOS, ni Windaube (aussi appelé par erreur "Windows") ne sont des options viables et sérieuses.  
 
-**Ubuntu** est un très bon point de départ : <https://ubuntu-fr.org>.
+* **Ubuntu** est un très bon point de départ : <https://ubuntu-fr.org>.
+* **Fedora** est une bonne alternative, plus "libre", à Ubuntu : <https://www.fedora-fr.org/>.
+* **Antergos**, distribution légère, rapide et accessible : <https://antergos.com>.
 
 <p align="center">
 <strong>Le premier acte de cohérence est l'abandon des logiciels propriétaires.<br/>
