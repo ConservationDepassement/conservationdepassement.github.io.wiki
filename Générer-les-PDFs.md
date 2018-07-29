@@ -6,6 +6,7 @@ Quelques règles pour que cela fonctionne bien:
 
 # Utilisation
 
+Pour faciliter l'utlisation de `pdc-gen.sh`, une `Makefile` a été créée dans le dossier racine du site ( (`/Makefile`)[https://raw.githubusercontent.com/ConservationDepassement/conservationdepassement.github.io/master/Makefile] ).  
 Voir `$ make help`.
 
 # Table des matières

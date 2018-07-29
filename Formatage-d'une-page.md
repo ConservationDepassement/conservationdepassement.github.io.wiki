@@ -24,7 +24,7 @@ Exemple :`_posts/2017-09-17-livre-audio-la-guerre-civile-en-france-chapitre-1.md
 
 ### Article classique
 
-Voir par exemple **[_posts/2017-10-09-l-heure-la-plus-sombre-87.md](https://raw.githubusercontent.com/ResponSySS/responsyss.github.io/master/_posts/2017-10-09-l-heure-la-plus-sombre-87.md)**.
+Voir par exemple **[_posts/2017-10-09-l-heure-la-plus-sombre-87.md](https://raw.githubusercontent.com/ConservationDepassement/conservationdepassement.github.io/master/_posts/2017-10-09-l-heure-la-plus-sombre-87.md)**.
 
 * Variables obligatoires :
 	* `title`, `subtitle`, `author`, `content_type`
@@ -34,7 +34,7 @@ Voir par exemple **[_posts/2017-10-09-l-heure-la-plus-sombre-87.md](https://raw.
 
 #### Extraits d'une œuvre
 
-Voir par exemple **[_posts/2018-01-11-la-guerre-d-espagne-partie-1.md](https://raw.githubusercontent.com/ResponSySS/responsyss.github.io/master/_posts/2018-01-11-la-guerre-d-espagne-partie-1.md)**.
+Voir par exemple **[_posts/2018-01-11-la-guerre-d-espagne-partie-1.md](https://raw.githubusercontent.com/ConservationDepassement/conservationdepassement.github.io/master/_posts/2018-01-11-la-guerre-d-espagne-partie-1.md)**.
 
 * Dans le cas d'un extrait, le post est formaté comme suit :   
 `title:    "{Nom de la Série ou du Chapitre} (partie X)"`    
@@ -45,7 +45,7 @@ Extraits du chap. X, "{Nom du Chapitre}", {pages citées}.`
 
 ### Post renvoyant à un texte
 
-Voir par exemple **[_posts/2017-12-03-misere-du-feminisme.md](https://raw.githubusercontent.com/ResponSySS/responsyss.github.io/master/_posts/2017-12-03-misere-du-feminisme.md)**.
+Voir par exemple **[_posts/2017-12-03-misere-du-feminisme.md](https://raw.githubusercontent.com/ConservationDepassement/conservationdepassement.github.io/master/_posts/2017-12-03-misere-du-feminisme.md)**.
 
 * Variables obligatoires :
 	* `title`, `subtitle`
@@ -55,7 +55,7 @@ Voir par exemple **[_posts/2017-12-03-misere-du-feminisme.md](https://raw.github
 
 ## Texte
 
-Voir par exemple **[textes/internationale-situationniste/de-la-misère-en-milieu-étudiant.md](https://raw.githubusercontent.com/ResponSySS/responsyss.github.io/master/textes/internationale-situationniste/de-la-misère-en-milieu-étudiant.md)**.
+Voir par exemple **[textes/internationale-situationniste/de-la-misère-en-milieu-étudiant.md](https://raw.githubusercontent.com/ConservationDepassement/conservationdepassement.github.io/master/textes/internationale-situationniste/de-la-misère-en-milieu-étudiant.md)**.
 
 * Doit être nommé selon le format suivant :  
 `textes/{groupe-ou-auteur}/{titre-du-texte}.md`  

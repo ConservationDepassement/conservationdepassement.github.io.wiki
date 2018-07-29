@@ -1,6 +1,6 @@
 # Problème des chemins d'accès aux images
 
-*(exemple avec __[textes/la-guerre-sociale/](https://github.com/ResponSySS/responsyss.github.io/tree/master/textes/la-guerre-sociale)__ et __[misere-du-feminisme.md](https://raw.githubusercontent.com/ResponSySS/responsyss.github.io/master/textes/la-guerre-sociale/misere-du-feminisme.md)__)*
+*(exemple avec __[textes/la-guerre-sociale/](https://github.com/ConservationDepassement/conservationdepassement.github.io/tree/master/textes/la-guerre-sociale)__ et __[misere-du-feminisme.md](https://raw.githubusercontent.com/ConservationDepassement/conservationdepassement.github.io/master/textes/la-guerre-sociale/misere-du-feminisme.md)__)*
 
 Lorsque le site est construit dans **_site/** (`$ bundle exec jekyll build`), *jekyll* convertit tous les liens en liens absolus. Aucun soucis à se faire à priori.  
 Cependant, lorsque le site est hébergé sur le serveur local (`$ bundle exec jekyll serve`), **les liens vers les images restent les mêmes dans la page *MD* et dans la page *HTML* alors que la page *HTML* est déplacé dans un sous-dossier** par rapport aux images.

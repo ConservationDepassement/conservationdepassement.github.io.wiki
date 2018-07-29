@@ -94,15 +94,15 @@ Voici comment nous soummettre votre travail via GitHub et *git*.
 
 ## La première fois 
 
-1) Créer un fork du respository du site (<https://github.com/ResponSySS/responsyss.github.io>) via l'interface GitHub
-2) Cloner le repository de votre fork sur votre ordinateur local : `git clone https://github.com/ResponSySS/responsyss.github.io`
+1) Créer un fork du respository du site (<https://github.com/ConservationDepassement/conservationdepassement.github.io>) via l'interface GitHub
+2) Cloner le repository de votre fork sur votre ordinateur local : `git clone https://github.com/ConservationDepassement/conservationdepassement.github.io`
 3) Renseigner les adresses du repository source (`upstream`) et de votre fork (`origin`) :
-	* `git remote add upstream https://github.com/ResponSySS/responsyss.github.io`
+	* `git remote add upstream https://github.com/ConservationDepassement/conservationdepassement.github.io`
 	* `git remote add origin   https://github.com/MON_GITHUB/responsyss.github.io`
 4) Ajouter et faire un commit de vos changements : `git add *` et `git commit -m "{Description de votre travai}"`
 5) Uploader le changement sur votre repository : `git push origin master`
 6) Nous soumettre vos changements en créant une pull request via GitHub
-	1) Aller sur la page de votre repository (<https://github.com/ResponSySS/responsyss.github.io>)
+	1) Aller sur la page de votre repository (<https://github.com/ConservationDepassement/conservationdepassement.github.io>)
 	2) Appuyer sur "New pull request"
 
 ## Les fois d'après
